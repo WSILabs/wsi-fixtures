@@ -88,7 +88,7 @@ reproducibility.
 
 ## License
 
-Copyright 2026 Toby Cornish Consulting LLC. The repo metadata, scripts and
+Copyright 2026 Toby C. Cornish. The repo metadata, scripts and
 documentation are under the MIT License (see `LICENSE`), so anyone may use the
 corpus. Each fixture binary is governed by its own `<name>.LICENSE` file. See
 [WSILabs licensing](https://github.com/WSILabs/.github/blob/main/LICENSING.md) for how the other WSILabs repositories are
