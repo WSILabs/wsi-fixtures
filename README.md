@@ -28,6 +28,7 @@ contributed under CC-BY-4.0 (see `manifest.json` for the authoritative list):
 | `fixtures/dicom/3DHISTECH-JP2K/` | 2.66 MB | DICOM WSM (JPEG 2000, derived) | CC0-1.0 |
 | `fixtures/dicom/3DHISTECH-HTJ2K/` | 4.74 MB | DICOM WSM (HTJ2K, derived) | CC0-1.0 |
 | `fixtures/dicom/scan_621_grundium_dicom/` | 340.16 MB | DICOM WSM (JPEG-baseline) | CC-BY-4.0 |
+| `fixtures/dicom/Leica-4/` | 107.56 MB | DICOM WSM (TILED_SPARSE, JPEG; Leica GT450) | CC0-1.0 |
 
 Each fixture has a sibling `<name>.LICENSE` with the verbatim license
 deed and `<name>.PROVENANCE` recording source, SHA-256, and retrieval
@@ -40,7 +41,7 @@ the directory).
 ## How CI consumers use this
 
 Each GitHub Release hosts per-format tarballs; releases are cumulative, so the
-latest tag holds the whole corpus. The current release is **`v8`**:
+latest tag holds the whole corpus. The current release is **`v9`**:
 - `svs.tar` (~63 MB)
 - `ndpi.tar` (~189 MB)
 - `philips-tiff.tar` (~278 MB)
@@ -48,11 +49,17 @@ latest tag holds the whole corpus. The current release is **`v8`**:
 - `ome-tiff.tar` (~2 MB)
 - `bif.tar` (~217 MB)
 - `cog-wsi.tar` (~2 MB)
-- `dicom.tar` (~348 MB)
+- `dicom.tar` (~115 MB): 3DHISTECH-JP2K, 3DHISTECH-HTJ2K, Leica-4
+- `dicom-grundium.tar` (~340 MB): scan_621_grundium_dicom
 
 Each tarball preserves the in-repo directory structure: `tar xf
 svs.tar` extracts to `svs/CMU-1-Small-Region.svs`. Consumers should pull only
 the tarballs they need (`--pattern`) rather than the whole corpus.
+`manifest.json` records the tarball each fixture ships in (`tarball_asset`);
+`scripts/pack.sh` builds them from it.
+
+Up to `v8`, `dicom.tar` also held `scan_621_grundium_dicom`. From `v9` it is
+in `dicom-grundium.tar`: add `--pattern 'dicom-grundium.tar'` if you need it.
 
 Example GitHub Actions step:
 
@@ -61,7 +68,7 @@ Example GitHub Actions step:
   run: |
     mkdir -p sample_files
     cd sample_files
-    gh release download v5 --repo wsilabs/wsi-fixtures \
+    gh release download v9 --repo wsilabs/wsi-fixtures \
       --pattern 'svs.tar' --pattern 'ndpi.tar'   # only what you need
     for t in *.tar; do tar xf "$t" && rm "$t"; done
   env:
@@ -82,7 +89,8 @@ reproducibility.
 3. Add the binary at `fixtures/<format>/<name>`.
 4. Update `manifest.json`.
 5. Run `scripts/verify.sh` — must pass.
-6. Run `scripts/pack.sh` — produces `dist/<format>.tar`.
+6. Run `scripts/pack.sh` — produces each `dist/<tarball_asset>` named in
+   `manifest.json`.
 7. Publish a NEW release tag (e.g. `v2`) with the rebuilt tarballs.
    Do not modify existing release assets — releases are immutable.
 

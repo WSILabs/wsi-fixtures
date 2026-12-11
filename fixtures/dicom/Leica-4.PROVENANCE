@@ -1,0 +1,16 @@
+source_url: https://openslide.cs.cmu.edu/download/openslide-testdata/DICOM/Leica-4.zip
+retrieval_date: 2026-12-11
+archive_sha256: 71bd6db778d8565b28aa358d1abce0c55985c149183630c2ed31d1f8757185bb
+format: DICOM VL Whole Slide Microscopy (TILED_SPARSE, JPEG; native label)
+scanner: Leica GT450
+license_spdx: CC0-1.0
+license_file: Leica-4.LICENSE
+instances: 6 (.dcm, named by SOP Instance UID); per-instance SHA-256 in manifest.json
+citation: |
+  Leica GT450 whole-slide microscopy series from the openslide-testdata DICOM
+  corpus (https://openslide.cs.cmu.edu/download/openslide-testdata/DICOM/),
+  index.yaml entry Leica-4.zip: "Brightfield, TILED_SPARSE, JPEG, scanned on
+  Leica GT450, from WG26 PV22 connectathon", credit Leica, license CC0-1.0.
+  The six .dcm instances are extracted from the archive unchanged (archive
+  SHA-256 above matches index.yaml); the archive's DICOMDIR is omitted. The
+  only TILED_SPARSE series in the corpus.
