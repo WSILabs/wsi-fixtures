@@ -1,5 +1,5 @@
 {
-  "version": "v8",
+  "version": "v9",
   "fixtures": [
     {
       "path": "fixtures/svs/CMU-1-Small-Region.svs",
@@ -229,7 +229,7 @@
       "retrieval_date": "2026-06-14",
       "license_spdx": "CC-BY-4.0",
       "license_file": "fixtures/dicom/scan_621_grundium_dicom.LICENSE",
-      "tarball_asset": "dicom.tar"
+      "tarball_asset": "dicom-grundium.tar"
     },
     {
       "path": "fixtures/dicom/scan_621_grundium_dicom/scan_621__overview.dcm",
@@ -239,7 +239,7 @@
       "retrieval_date": "2026-06-14",
       "license_spdx": "CC-BY-4.0",
       "license_file": "fixtures/dicom/scan_621_grundium_dicom.LICENSE",
-      "tarball_asset": "dicom.tar"
+      "tarball_asset": "dicom-grundium.tar"
     },
     {
       "path": "fixtures/dicom/scan_621_grundium_dicom/scan_621__pyr00.dcm",
@@ -249,7 +249,7 @@
       "retrieval_date": "2026-06-14",
       "license_spdx": "CC-BY-4.0",
       "license_file": "fixtures/dicom/scan_621_grundium_dicom.LICENSE",
-      "tarball_asset": "dicom.tar"
+      "tarball_asset": "dicom-grundium.tar"
     },
     {
       "path": "fixtures/dicom/scan_621_grundium_dicom/scan_621__pyr02.dcm",
@@ -259,7 +259,7 @@
       "retrieval_date": "2026-06-14",
       "license_spdx": "CC-BY-4.0",
       "license_file": "fixtures/dicom/scan_621_grundium_dicom.LICENSE",
-      "tarball_asset": "dicom.tar"
+      "tarball_asset": "dicom-grundium.tar"
     },
     {
       "path": "fixtures/dicom/scan_621_grundium_dicom/scan_621__pyr04.dcm",
@@ -269,7 +269,7 @@
       "retrieval_date": "2026-06-14",
       "license_spdx": "CC-BY-4.0",
       "license_file": "fixtures/dicom/scan_621_grundium_dicom.LICENSE",
-      "tarball_asset": "dicom.tar"
+      "tarball_asset": "dicom-grundium.tar"
     },
     {
       "path": "fixtures/dicom/scan_621_grundium_dicom/scan_621__thumbnail.dcm",
@@ -279,6 +279,66 @@
       "retrieval_date": "2026-06-14",
       "license_spdx": "CC-BY-4.0",
       "license_file": "fixtures/dicom/scan_621_grundium_dicom.LICENSE",
+      "tarball_asset": "dicom-grundium.tar"
+    },
+    {
+      "path": "fixtures/dicom/Leica-4/1.3.6.1.4.1.36533.116129230228107214763613716719238114924751.dcm",
+      "size": 128116,
+      "sha256": "8686256901b3403cb185a5c6253e1561b17cf1d13342a6bf8345c412d8c31c30",
+      "source_url": "https://openslide.cs.cmu.edu/download/openslide-testdata/DICOM/Leica-4.zip",
+      "retrieval_date": "2026-12-11",
+      "license_spdx": "CC0-1.0",
+      "license_file": "fixtures/dicom/Leica-4.LICENSE",
+      "tarball_asset": "dicom.tar"
+    },
+    {
+      "path": "fixtures/dicom/Leica-4/1.3.6.1.4.1.36533.1881662823325113479691652532302192524914036.dcm",
+      "size": 13367590,
+      "sha256": "aee44c12b51d76ca5e63de681dd86490c6ccc572507fcf32e04241de105f57ec",
+      "source_url": "https://openslide.cs.cmu.edu/download/openslide-testdata/DICOM/Leica-4.zip",
+      "retrieval_date": "2026-12-11",
+      "license_spdx": "CC0-1.0",
+      "license_file": "fixtures/dicom/Leica-4.LICENSE",
+      "tarball_asset": "dicom.tar"
+    },
+    {
+      "path": "fixtures/dicom/Leica-4/1.3.6.1.4.1.36533.21773233891171386611617621819013191107166.dcm",
+      "size": 68172052,
+      "sha256": "334407908d16d629d3f0b2c7e782fdf223bcc3761ab23ec8d810922d50e205fc",
+      "source_url": "https://openslide.cs.cmu.edu/download/openslide-testdata/DICOM/Leica-4.zip",
+      "retrieval_date": "2026-12-11",
+      "license_spdx": "CC0-1.0",
+      "license_file": "fixtures/dicom/Leica-4.LICENSE",
+      "tarball_asset": "dicom.tar"
+    },
+    {
+      "path": "fixtures/dicom/Leica-4/1.3.6.1.4.1.36533.2391938919943337319712912711949255392271.dcm",
+      "size": 16729978,
+      "sha256": "d88f2d7dac3cd21122f71acaf8efcb25dcd22d940745c3543e56833f0d687702",
+      "source_url": "https://openslide.cs.cmu.edu/download/openslide-testdata/DICOM/Leica-4.zip",
+      "retrieval_date": "2026-12-11",
+      "license_spdx": "CC0-1.0",
+      "license_file": "fixtures/dicom/Leica-4.LICENSE",
+      "tarball_asset": "dicom.tar"
+    },
+    {
+      "path": "fixtures/dicom/Leica-4/1.3.6.1.4.1.36533.2411761230176195652241589819186191207215116.dcm",
+      "size": 13338328,
+      "sha256": "953927614b4e7698f5fb8ff8a9da099010af205ed091e11c9ca3733db65f08c0",
+      "source_url": "https://openslide.cs.cmu.edu/download/openslide-testdata/DICOM/Leica-4.zip",
+      "retrieval_date": "2026-12-11",
+      "license_spdx": "CC0-1.0",
+      "license_file": "fixtures/dicom/Leica-4.LICENSE",
+      "tarball_asset": "dicom.tar"
+    },
+    {
+      "path": "fixtures/dicom/Leica-4/1.3.6.1.4.1.36533.2642199142199497125516614013324167247234250.dcm",
+      "size": 1001624,
+      "sha256": "25c901e3556d2f78a88127b536ed9e7c8909e8eb6358db0e0891b7fc3ee112d0",
+      "source_url": "https://openslide.cs.cmu.edu/download/openslide-testdata/DICOM/Leica-4.zip",
+      "retrieval_date": "2026-12-11",
+      "license_spdx": "CC0-1.0",
+      "license_file": "fixtures/dicom/Leica-4.LICENSE",
       "tarball_asset": "dicom.tar"
     }
   ]
