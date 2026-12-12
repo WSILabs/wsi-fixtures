@@ -1,0 +1,12 @@
+source: NCI Imaging Data Commons (IDC), data release v25
+collection: tcga_hnsc
+series_instance_uid: 1.3.6.1.4.1.5962.99.1.1576131244.388053538.1637958703788.2.0
+collection_doi: https://doi.org/10.5281/zenodo.12690033
+retrieval: idc-index download_from_selection (s5cmd from IDC's public AWS bucket idc-open-data), 2026-12-11
+retrieval_date: 2026-12-11
+format: DICOM VL Whole Slide Microscopy Image series
+content: JPEG 2000 level 0 (2040x1536) plus an uncompressed 144x54 VOLUME instance imaging a different extent, and an uncompressed thumbnail
+license_spdx: CC-BY-3.0
+license_file: IDC-TCGA-HNSC.LICENSE
+instances: 3 (3092228 bytes); each file's size matches IDC's sm_instance_index; per-file SHA-256 in manifest.json
+note: files are named by IDC's crdc_instance_uuid, unchanged from the download
