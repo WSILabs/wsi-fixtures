@@ -1,0 +1,14 @@
+source_url: https://openslide.cs.cmu.edu/download/openslide-testdata/Mirax/CMU-1-Saved-1_2.zip
+retrieval_date: 2026-12-11
+archive_sha256: 4c6067e2950855986058648f1241c6c0c73d8a6dd0ec872e391e3d0531159e0c
+format: 3DHISTECH MIRAX (.mrxs file + CMU-1-Saved-1_2/ data folder: Slidedat.ini, Index.dat, Data*.dat)
+license_spdx: CC0-1.0
+license_file: CMU-1-Saved-1_2.mrxs.LICENSE
+files: 25 (170041400 bytes); per-file SHA-256 in manifest.json
+citation: |
+  From the openslide-testdata MIRAX corpus
+  (https://openslide.cs.cmu.edu/download/openslide-testdata/Mirax/),
+  index.yaml entry CMU-1-Saved-1_2.zip: "Quick save of CMU-1.mrxs at 1/2 resolution (multiple images per position), brightfield, JPEG, CURRENT_SLIDE_VERSION 1.9", license CC0-1.0. The .mrxs file and
+  its data folder are extracted from the archive unchanged (archive SHA-256
+  above matches index.yaml). A MIRAX slide is the .mrxs file together with
+  the folder of the same name beside it; keep them together.
