@@ -18,3 +18,7 @@ fixtures/**/*.iris
 fixtures/**/*.ome.tiff
 fixtures/**/*.dcm
 fixtures/**/*.zip
+
+# MIRAX: the .mrxs file and its data folder (Slidedat.ini, Index.dat, Data*.dat).
+fixtures/**/*.mrxs
+fixtures/mrxs/*/
