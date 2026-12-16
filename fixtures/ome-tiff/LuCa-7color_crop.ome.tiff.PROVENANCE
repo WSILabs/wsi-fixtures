@@ -1,0 +1,63 @@
+source_url: https://downloads.openmicroscopy.org/images/OME-TIFF/2016-06/sub-resolutions/Fluorescence/LuCa-7color_Scan1.ome.tiff
+source_readme: https://downloads.openmicroscopy.org/images/OME-TIFF/2016-06/sub-resolutions/Fluorescence/readme.txt
+source_file: LuCa-7color_Scan1.ome.tiff
+source_size_bytes: 2085508976 (matches the server's Content-Length; server Last-Modified 2019-02-10 20:57:35 GMT)
+source_sha256: 50cc938e259673c4e62385ceb49c8707cead252566932bf47ed20f2afc5614f0
+upstream: LuCa-7color_Scan1.qptiff, PerkinElmer Vectra QPTIFF sample (c) PerkinElmer, CC BY 4.0, https://downloads.openmicroscopy.org/images/Vectra-QPTIFF/perkinelmer/PKI_scans/
+retrieval_date: 2026-12-15
+derivation_date: 2026-12-15
+format: OME-TIFF (BigTIFF; 5-channel 8-bit fluorescence pyramid, 6 levels; thumbnail/Overview/Label associated images)
+crop_level0: x=2592 y=6432 width=2528 height=2656 (level k = level 0 / 2^k on whole pixels; level 5: x=81 y=201 width=79 height=83)
+size_bytes: 53164557
+sha256: b55cd6cb18a9f61924027438517a9185f36888a3fff622303e41c25727d31070
+license_spdx: CC-BY-4.0
+license_file: LuCa-7color_crop.ome.tiff.LICENSE
+tools: Python 3.14.0, tifffile 2026.12.12, imagecodecs 2026.11.11, numpy 2.5.5
+script: scripts/make_luca_crop.py (python scripts/make_luca_crop.py LuCa-7color_Scan1.ome.tiff fixtures/ome-tiff/LuCa-7color_crop.ome.tiff; its defaults are the crop above; output is byte-for-byte reproducible)
+attribution_required: |
+  "LuCa-7color_Scan1.ome.tiff", sample OME-TIFF file (c) by the OME Consortium,
+  derived from the sample PerkinElmer Vectra QPTIFF file
+  "LuCa-7color_Scan1.qptiff" (c) PerkinElmer; both CC BY 4.0. Cropped (see
+  above).
+citation: |
+  Crop of the OME sample LuCa-7color_Scan1.ome.tiff: a PerkinElmer Vectra
+  Polaris scan (5 channels DAPI, FITC, CY3, Texas Red, CY5 with OME Channel
+  Colors; 10x objective, 0.498 um/px) that Bio-Formats
+  6.0.0-rc1 converted to OME-TIFF with sub-resolutions. The source is 2.09 GB
+  (24960 x 34560 at level 0).
+
+  The crop keeps the source's structure so a reader takes the same code
+  paths: BigTIFF; one top-level IFD per channel (1 sample, MINISBLACK, uint8,
+  LZW, no predictor), each with 5 SubIFDs; levels 0-2 tiled 512x512 (the crop
+  sizes are not multiples of 512, so every tiled level has partial edge
+  tiles), levels 3-5 stripped with one row per strip; then thumbnail
+  (195x270), Overview (2090x4036) and Label (522x450), RGB, planar-separate,
+  LZW, one row per strip, pixels copied unchanged. Every IFD has the source's
+  tag set with the source's types and values (Software "OME Bio-Formats
+  6.0.0-rc1", resolution rationals including the unscaled level-0 resolution
+  on every SubIFD, SampleFormat, NewSubfileType as SHORT, LONG8 sizes and
+  byte counts, the ImageJ-style ImageDescription on every IFD after the
+  first, the empty SubIFDs tag on the associated IFDs). Tile and strip data
+  are re-encoded (LZW), so compressed bytes differ from the source; decoded
+  pixels are identical.
+
+  The OME-XML is the source's byte for byte except: Image 0 Pixels
+  SizeX/SizeY (2528/2656), the PyramidResolution sizes for levels 1-5, and
+  the file identity (root UUID and the 8 TiffData UUID/FileName elements now
+  name this file, with a UUID derived from the source's UUID and the crop
+  rectangle). The TiffData IFD/FirstC/PlaneCount mapping is unchanged (the
+  directory order is the same). OriginalMetadata annotations (e.g. the
+  QPTIFF's ImageWidth 24960) are kept as they describe the source scan.
+
+  Crop chosen on level 4 as the 2528x2656 window (origin and size multiples
+  of 32) maximizing the smallest per-channel fraction of pixels above that
+  channel's tissue median signal: 0.94/0.94/0.88/0.96/0.89 for
+  DAPI/FITC/CY3/Texas Red/CY5. Verified with tifffile: every channel and
+  level pixel-identical to the source region (source tiles decoded directly
+  with imagecodecs), the three associated images identical, series read as
+  the source's (series 0 CYX, 6 levels; thumbnail, Overview, Label).
+
+  Size: 26.35 MB level 0, 9.83 MB levels 1-5, 15.91 MB Overview, 0.66 MB
+  Label, 0.11 MB thumbnail, 0.31 MB IFDs/offset tables/OME-XML.
+
+  For WSILabs/wsireader #42 (multichannel fluorescence OME-TIFF).
