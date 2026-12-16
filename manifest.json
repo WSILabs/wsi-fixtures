@@ -1,5 +1,5 @@
 {
-  "version": "v13",
+  "version": "v14",
   "fixtures": [
     {
       "path": "fixtures/svs/CMU-1-Small-Region.svs",
@@ -1540,6 +1540,676 @@
       "license_spdx": "CC-BY-4.0",
       "license_file": "fixtures/ome-tiff/XT375_crop.ome.tif.LICENSE",
       "tarball_asset": "ome-tiff.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-WUSTL/0057fd9f-b828-492c-8246-d1a2ae0a201d.dcm",
+      "size": 17050,
+      "sha256": "5b63ba35b787259ea57240771c23886235c22a5b6fde9366056b92a4315abb53",
+      "source_url": "https://doi.org/10.5281/zenodo.12689993",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-WUSTL.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-WUSTL/0b763b5a-08a0-4bfe-9123-a8281b9ee927.dcm",
+      "size": 17054,
+      "sha256": "93335aea813bfb3e513346fa7b13d4e2bb184d2a6cf1c3a6c759514ae7a9475a",
+      "source_url": "https://doi.org/10.5281/zenodo.12689993",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-WUSTL.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-WUSTL/166f1b75-0000-4c2a-a893-b9d0c8b6956f.dcm",
+      "size": 17264,
+      "sha256": "deb9b91bbd63421c6b4a561fac4cbe359a84b2d328ba97010bcf91840b16c2d5",
+      "source_url": "https://doi.org/10.5281/zenodo.12689993",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-WUSTL.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-WUSTL/44e30d32-2b18-41c1-a628-2541a79d61cd.dcm",
+      "size": 17082,
+      "sha256": "e4b7453592cb5c08a4589cc8f0f4df25e880bab8df655944d69f89cfa48f2485",
+      "source_url": "https://doi.org/10.5281/zenodo.12689993",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-WUSTL.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-WUSTL/47f735c3-3028-4700-bba6-c447e4dc93ab.dcm",
+      "size": 17046,
+      "sha256": "41162a3ff7d78e4d53f15b2e500f1cbc187884a84cad4b27c7664aa849a6b551",
+      "source_url": "https://doi.org/10.5281/zenodo.12689993",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-WUSTL.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-WUSTL/4bbb6d47-9e2f-4105-92a8-3ebd77fbb97f.dcm",
+      "size": 17054,
+      "sha256": "c80f9d307db0184f0f79bd2721f7b50b2581adf110f7566fad6d9310cc2736c7",
+      "source_url": "https://doi.org/10.5281/zenodo.12689993",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-WUSTL.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-WUSTL/4c0bb535-706e-4897-b8b7-6cf3880590b9.dcm",
+      "size": 17070,
+      "sha256": "0fe2e9b9502bfc658b818bac8c28c14eb277347e021474e24d00605bffbc66af",
+      "source_url": "https://doi.org/10.5281/zenodo.12689993",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-WUSTL.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-WUSTL/5da718e9-8932-48fe-8c0a-7c144533a951.dcm",
+      "size": 17054,
+      "sha256": "d8ccfac8711d934dd937fdd1db24fbe760beb6b067e3a77f6b266027ebd79730",
+      "source_url": "https://doi.org/10.5281/zenodo.12689993",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-WUSTL.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-WUSTL/5efc4144-08b6-4279-8878-9401e461abb5.dcm",
+      "size": 17054,
+      "sha256": "45a9691fe4f55918448bd30bee88d29c9c6bb7ef0a23136893c25eaf00b373d0",
+      "source_url": "https://doi.org/10.5281/zenodo.12689993",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-WUSTL.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-WUSTL/5f93005c-1c5a-44eb-bd6b-b3a283398208.dcm",
+      "size": 17262,
+      "sha256": "7fccd82eafe1141dcdfc06acb09fc3d49a725c8583a0d67eef8154b34815b517",
+      "source_url": "https://doi.org/10.5281/zenodo.12689993",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-WUSTL.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-WUSTL/612fc5d8-759c-4b78-97f5-2d29b361e428.dcm",
+      "size": 17076,
+      "sha256": "bd762519e766813775222cd16545d02f3ff20cc7b0855729f699067b769a080d",
+      "source_url": "https://doi.org/10.5281/zenodo.12689993",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-WUSTL.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-WUSTL/63583617-4abf-4fcd-a7c1-9c0531db69fe.dcm",
+      "size": 17050,
+      "sha256": "1036de4217c4471b63e01285228ca4ec65c2afd2083ac998c5c63923dd9c0b26",
+      "source_url": "https://doi.org/10.5281/zenodo.12689993",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-WUSTL.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-WUSTL/a136a28b-f964-41f2-ad89-71e31cbcab1e.dcm",
+      "size": 17262,
+      "sha256": "99cbe92efbe4c6cf8e20cead0d0cee6de52791ab579c0e33d72d7d34a9d3696f",
+      "source_url": "https://doi.org/10.5281/zenodo.12689993",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-WUSTL.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-WUSTL/ae7a27fd-57b0-4622-989f-a4974f2b205c.dcm",
+      "size": 17262,
+      "sha256": "fd89ed47502241358b8b8bd80860d0d3387567e6fb537e9ed205f4ea7ee49fe8",
+      "source_url": "https://doi.org/10.5281/zenodo.12689993",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-WUSTL.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-WUSTL/b77822f2-ce7d-492a-9d0c-d64ee14dab2a.dcm",
+      "size": 17058,
+      "sha256": "3ef733d7fbbca81997a49fa12521cd7469f68875fc82ea114877dd55f3357058",
+      "source_url": "https://doi.org/10.5281/zenodo.12689993",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-WUSTL.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-WUSTL/c0abd1f0-2d0f-44c4-8e9d-b4df6a0aa5f5.dcm",
+      "size": 17050,
+      "sha256": "c42d372d56a867471e659e54e8c2fb9d0eb8428dba8b22439c74daeb6aeda09c",
+      "source_url": "https://doi.org/10.5281/zenodo.12689993",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-WUSTL.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-WUSTL/c2c34235-da2d-45e4-8802-cac55c3cad7a.dcm",
+      "size": 17046,
+      "sha256": "2fffff6e41bd531884cd6f57e2dec45d53826e7fcd676c74e65ff749bf46e21c",
+      "source_url": "https://doi.org/10.5281/zenodo.12689993",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-WUSTL.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-WUSTL/c499bd2c-9452-494c-9086-fb6897402256.dcm",
+      "size": 17044,
+      "sha256": "9daadcddf4aa837c84e952d06c6c410fb3796be1473be33a89a9c93abe2912b1",
+      "source_url": "https://doi.org/10.5281/zenodo.12689993",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-WUSTL.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-WUSTL/c6defbdc-bf1d-4ff6-be05-7afb84e2c944.dcm",
+      "size": 17144,
+      "sha256": "adc2bea767112595e45ae6a3e97daa6f9ff8448d7a4009ce1255e384d3c86c82",
+      "source_url": "https://doi.org/10.5281/zenodo.12689993",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-WUSTL.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-WUSTL/c8e17fb6-e629-4481-8829-2dd4f323e974.dcm",
+      "size": 17050,
+      "sha256": "1003330d967f4acbd28fe396f5ff4a70b470e824e80f0171ecaad3b8fadc71da",
+      "source_url": "https://doi.org/10.5281/zenodo.12689993",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-WUSTL.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-WUSTL/cf9e5597-9ea1-4745-8925-20953fa48977.dcm",
+      "size": 17266,
+      "sha256": "14786d7db769a115cb45e270299e95f27f0b5681f483b062eca9fc3938b73cb2",
+      "source_url": "https://doi.org/10.5281/zenodo.12689993",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-WUSTL.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-WUSTL/d4e4f188-c656-4cda-8fdd-feefc08095ce.dcm",
+      "size": 17268,
+      "sha256": "0bee8ec4c2bbf2117a104a82ca0d9ac1713935e6ae0af8d3448af5a55d0b3b3d",
+      "source_url": "https://doi.org/10.5281/zenodo.12689993",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-WUSTL.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-WUSTL/d537ae45-3dc5-40e6-9106-bea7e8baada8.dcm",
+      "size": 17054,
+      "sha256": "7bc464c14b5f50655476fe22abd0ba8fc2c8398c88661a89ee6751f378d3eb34",
+      "source_url": "https://doi.org/10.5281/zenodo.12689993",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-WUSTL.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-WUSTL/e74c58ee-2062-4677-a39d-c07a8a99b687.dcm",
+      "size": 17070,
+      "sha256": "5108f4fdd163784e4ec4b29993e049b1e516b1550723420a393ccecd2cdb9271",
+      "source_url": "https://doi.org/10.5281/zenodo.12689993",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-WUSTL.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-WUSTL/ee5f8531-7005-4798-9598-6528ee496519.dcm",
+      "size": 17052,
+      "sha256": "3593d851a201f9d2511b1234bd0f3cec762c3b9e849016efbac881c407dbcf19",
+      "source_url": "https://doi.org/10.5281/zenodo.12689993",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-WUSTL.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-WUSTL/f2dc2477-c7be-44d3-b1a4-0d0d3ef348ff.dcm",
+      "size": 17272,
+      "sha256": "a6b6044eb718469b5c55212bde07cb62cfb62ef86ec9c9c731397d2d88ec93bb",
+      "source_url": "https://doi.org/10.5281/zenodo.12689993",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-WUSTL.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-WUSTL/f5bdbce4-94b8-4ccb-8cde-334be2e36370.dcm",
+      "size": 17272,
+      "sha256": "071290369e43543d369e7b2963e2b48b51151cd2990ec6ee088ba1b503cee991",
+      "source_url": "https://doi.org/10.5281/zenodo.12689993",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-WUSTL.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/015c7027-c1a0-4ecb-9ed0-104b59650e63.dcm",
+      "size": 759988,
+      "sha256": "fd9d39fa91cd2d94ad15c373106a1befdf26002fbf34c8474dbfb7c0d6abcafe",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/02b613aa-2232-4e96-b059-70d8620d2457.dcm",
+      "size": 692982,
+      "sha256": "a252cab167a1f723b41a41294931f28437f0b2b16be3db748bc5d287da32351f",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/0e60a91d-5a23-4637-a616-987c37a80dab.dcm",
+      "size": 1007656,
+      "sha256": "ef0a548d618270894422b808161b7813581f50d13d6c5061c881181d0e67f7cb",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/0f8771ed-806d-447a-b3b2-e416a143ec24.dcm",
+      "size": 547992,
+      "sha256": "24561682eefa47f1949e445964163b71898ec0b48e9cd964ee19854e827488a8",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/10a29951-2548-4d22-9f31-2bc5367b4a63.dcm",
+      "size": 572168,
+      "sha256": "888d2d192aa8baf02e29cf59693883849ae4a3bc722fda9831c622452f3d667a",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/22142363-3a81-457a-895f-9230a6e8e633.dcm",
+      "size": 673326,
+      "sha256": "68b637ac7d2b6c8b2c103f0928b410d4896d6d1a42a9a7705d42aae09dc5180d",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/234b5253-2b06-40c8-b702-9995b9ca90d3.dcm",
+      "size": 772706,
+      "sha256": "d80e1fa8e4bd85d4c8d426a6770a7420a50b5d7d97c2a7cfdb39e852cc126559",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/28fbe83c-ec39-4e48-95f8-cc970913b19f.dcm",
+      "size": 679094,
+      "sha256": "ca56439e3c42b1ff7fac21febf4dbb708b9d2657e49476558e5a0a69fa927847",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/2b21f05d-157f-4828-894e-5a2685ec9b73.dcm",
+      "size": 845612,
+      "sha256": "f9b2a465380bf26b79f419442e099084b966827057d25bed28ca820db82f75a4",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/2fcee54e-6625-46c4-a5e3-932e58b759d0.dcm",
+      "size": 569016,
+      "sha256": "7a46623401e660e669f74a53f0fd72f88e88211eccad5699bc04142c9d28a5e9",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/30bb33e3-daa4-4d2c-bbf4-59133e6bd854.dcm",
+      "size": 821728,
+      "sha256": "087dcd2737c7105f877be602dbea501dd428a492a2c4a657df171f8198244536",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/367f3fc9-8ea0-43ce-a18a-dc8c97ed2ebe.dcm",
+      "size": 775120,
+      "sha256": "b948055cc52c15e2fd7ae78059277e550755def9cafa37ef9e84820edc6f1d22",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/442e61a9-65e5-4c69-a7e0-63393f0f2225.dcm",
+      "size": 635522,
+      "sha256": "2fa1df9619f0f27a81f20d101f0546224404b38d23f828267f57290ddbf7d2d7",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/44e28576-523b-4ca9-b349-f8e62de76994.dcm",
+      "size": 927252,
+      "sha256": "075068381a0766de5a825db5b66937ec422af2dc5d616b13a81313dcd5b9cae8",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/489762da-8e91-4317-aa18-485e56f6dc55.dcm",
+      "size": 1029472,
+      "sha256": "55e1a309ca9a8c92dfa98d38c0c197c051ee067f11e773ff7b4c6a3b4a8b128d",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/4ced8d86-1d04-4c74-a2e6-f6f871bd8e4b.dcm",
+      "size": 531990,
+      "sha256": "e0516a84069149237322238e722379642de10f34a4c70876360bba04d0adfd45",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/526e5885-0e99-4e1e-ba69-9737178d70ca.dcm",
+      "size": 971598,
+      "sha256": "154a1335fa22ed8efceae900572a08fb5094d4b0c021a2d9ba5261f9c7e31054",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/532cc84c-8113-4036-a89d-62bb0f5133d7.dcm",
+      "size": 843726,
+      "sha256": "069d269ce4c8673e1eb0edd37312c2dbdd441e8b142d45304ada3565ec1b6ea4",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/5bb9de13-cc4e-4965-bed2-c99b0f5580bd.dcm",
+      "size": 705946,
+      "sha256": "b02505e367645fc6bb902e268d1b48de974752aeb607b869a1c6acf24adadb8d",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/61630357-98d6-48ea-8800-1433fae15b4b.dcm",
+      "size": 995482,
+      "sha256": "d93d2f7ad894b96b50f8098621d65c12532d5da7be9887d74813b7bca7098176",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/64df3057-c5a8-4462-9ae1-9c9809338755.dcm",
+      "size": 702452,
+      "sha256": "9de3f1c0798b148437d1342eeb495ac70b43c737f3974fbe3a4a217b63a4d044",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/6a96f7e3-eef9-41ec-8394-0c2bd53e9cbb.dcm",
+      "size": 971844,
+      "sha256": "eda03c22f29b754c149e260822064ad7ba619d39513c113ea74c0dfcc5ff3f90",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/74a8da50-ea40-4a63-9abc-52a1c6887538.dcm",
+      "size": 863028,
+      "sha256": "7beac0a7046ba6d78e72cbc92f181a559c57e03c949bd34a224769466d034412",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/80723986-8a9b-4e0a-8725-191d52d0d799.dcm",
+      "size": 1004546,
+      "sha256": "6434dd249cd0830acc5aa79e84ca3a82ee82cc391100e8f0e38f839acbb09b89",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/83eb8e9e-221d-47e8-b753-ecec7c560f7e.dcm",
+      "size": 767044,
+      "sha256": "ccceaeec95cf6a1bbdb962df747bc73c4b72cdb1ab60d715481a7fab93833acc",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/85a477d0-2dd0-40b4-a055-f176807dcdaa.dcm",
+      "size": 736628,
+      "sha256": "cd71cea79bb990bbdfd79078242c1e654ebeee894fcdd51fd2ebf9b13a45274b",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/8657c2f4-7118-4b9e-ac6a-905060bfc964.dcm",
+      "size": 985028,
+      "sha256": "7c5ec212d197c2023dc905aca677fcd5280548482bb09d9e158363d11f5ce601",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/88a1e16e-3c29-4f89-a180-211f31bc1938.dcm",
+      "size": 766922,
+      "sha256": "eca7eeffe7251229b6a54e360fc9c4234cae90ab934dfccc3a74555cc9253989",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/8b9992e7-a972-48ef-904e-709218ab1ce1.dcm",
+      "size": 613282,
+      "sha256": "b76a7b84746e3c00c5bc713160bdc537f19377f549e73d970e447c4911870e51",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/8c24fb8d-ca38-4c98-b4bd-59cf6881f978.dcm",
+      "size": 836922,
+      "sha256": "ca55740fcabf26027a362b5992dd293749d41e0209d515478b688798ca7926e4",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/a449271c-6d13-4f16-9b40-6029b28d7117.dcm",
+      "size": 598732,
+      "sha256": "af17d8a19f9c8cb40583b5c8ecede8876d9dec48b51e1ef2ced48686739b834f",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/b73a1d65-5c57-4562-8760-5de3cb8f8c79.dcm",
+      "size": 1016096,
+      "sha256": "0468ee5bb397e1602ca9c5067f62257ea234393d6e50e18f469cd7b4c9bf37e6",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/bd360661-9bb3-49c8-abe6-f9993f138275.dcm",
+      "size": 752156,
+      "sha256": "2e9a8944b20690a27c98f17098caf4bff2683e9d32009931222340ec754b9821",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/c9fba259-ae71-414a-b6b9-5871ca28930e.dcm",
+      "size": 920172,
+      "sha256": "ecaafd1ec417a4af7fc919927916333c48436466ea1c00e53d11fab7231ead37",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/cff4d566-3381-4e7b-8a76-3ef30654ccb4.dcm",
+      "size": 764646,
+      "sha256": "02887f169a6bcbe7d649232e02bc453840e421ddbdb0bf2c971522f433a5c118",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/d1bd57d5-fa62-4705-92e1-21898753b946.dcm",
+      "size": 966674,
+      "sha256": "45c41fae70093644ec197f468cc2be63d97470beb5b50bc2887b43008ce4349e",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/d48795dd-83ea-4073-88a6-8292f4994403.dcm",
+      "size": 714092,
+      "sha256": "74378e4754364ede78691bc0c985f67869fa0f1c36a342d0afa589b4b58c6eeb",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/dcfcc601-862d-4017-8bc2-886a8b3f71b5.dcm",
+      "size": 696996,
+      "sha256": "0932cd0ad0c1a21b06c215a735efe06dc36f5be90b72c63867821f7b6c4f3f99",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/f0624b10-2a63-47e3-89f7-7c3ed0e60047.dcm",
+      "size": 775812,
+      "sha256": "e1a88a064412b766492f7cdf94b2ec348c3822f030341f38ecf83019b577f747",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/dicom/IDC-HTAN-TNP-SARDANA/f202cee2-e9e5-4d88-a097-bee31455ac31.dcm",
+      "size": 949152,
+      "sha256": "9ce19a3b9326e9e173ad0e623d2e460a9b50ec24edb82b8c12ed16bf7ffafc6a",
+      "source_url": "https://doi.org/10.5281/zenodo.18488943",
+      "retrieval_date": "2026-12-16",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
+      "tarball_asset": "dicom-idc.tar"
     }
   ]
 }
