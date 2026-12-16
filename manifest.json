@@ -1,5 +1,5 @@
 {
-  "version": "v12",
+  "version": "v13",
   "fixtures": [
     {
       "path": "fixtures/svs/CMU-1-Small-Region.svs",
@@ -1529,6 +1529,16 @@
       "retrieval_date": "2026-12-15",
       "license_spdx": "CC-BY-4.0",
       "license_file": "fixtures/ome-tiff/LuCa-7color_crop.ome.tiff.LICENSE",
+      "tarball_asset": "ome-tiff.tar"
+    },
+    {
+      "path": "fixtures/ome-tiff/XT375_crop.ome.tif",
+      "size": 64130881,
+      "sha256": "cb88ab1f82eeb48b999c961df6ce992bfb375ca9425fb1f364f73d211ebf2148",
+      "source_url": "https://doi.org/10.5281/zenodo.19355873",
+      "retrieval_date": "2026-12-14",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/ome-tiff/XT375_crop.ome.tif.LICENSE",
       "tarball_asset": "ome-tiff.tar"
     }
   ]

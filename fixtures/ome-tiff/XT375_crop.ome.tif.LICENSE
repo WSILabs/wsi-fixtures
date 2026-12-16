@@ -1,0 +1,54 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+You are free to:
+  - Share — copy and redistribute the material in any medium or format
+  - Adapt — remix, transform, and build upon the material for any purpose,
+    even commercially.
+
+Under the following terms:
+  - Attribution — You must give appropriate credit, provide a link to the
+    license, and indicate if changes were made. You may do so in any reasonable
+    manner, but not in any way that suggests the licensor endorses you or your
+    use.
+
+Required attribution:
+  Chen, Jia-Yun; Santagata, Sandro (2026). "Multiplex Immunofluorescence
+  Whole-Slide Imaging of Porcine Kidney Xenografts in Nonhuman Primates
+  (HTG-B and HTG-D)" (Version v1.0) [Data set]. Zenodo.
+  https://doi.org/10.5281/zenodo.19355873. File "XT375.ome.tif".
+  Copyright (C) 2026 The Authors. Licensed under CC BY 4.0.
+  Source: https://zenodo.org/records/19355873
+  Changes: this file is a crop. The same 1200 x 1304 px region (level 0
+  origin x=2200, y=3120) was cut from every pyramid level of all 22 channels
+  and rewritten with tifffile; pixels are unchanged, and the OME-XML differs
+  only in the image size and the file UUID. See
+  XT375_crop.ome.tif.PROVENANCE.
+
+No additional restrictions — You may not apply legal terms or technological
+measures that legally restrict others from doing anything the license permits.
+
+The licensed material is provided as-is, without warranties; see Section 5
+(Disclaimer of Warranties and Limitation of Liability) of the legal code.
+
+For the full legal code, see:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+License confirmed 2026-12-15 from the Zenodo record
+https://zenodo.org/records/19355873 and its API record
+https://zenodo.org/api/records/19355873:
+  - License: Creative Commons Attribution 4.0 International (cc-by-4.0),
+    open access; rights line "Copyright (C) 2026 The Authors."
+  - Creators, in order: Chen, Jia-Yun (Harvard Medical School, ORCID
+    0000-0002-5473-3686; contact person); Santagata, Sandro (Brigham and
+    Women's Hospital, ORCID 0000-0002-7528-9668).
+  - Contributors: Chen, Jia-Yun (data curator); Chen, Yu-An and Arena, Sarah
+    (data managers), all Harvard Medical School.
+  - DOI 10.5281/zenodo.19355873 (concept DOI 10.5281/zenodo.19355872);
+    version v1.0; published 2026-04-10; resource type Dataset; publisher
+    Zenodo; community Laboratory of Systems Pharmacology (labsyspharm).
+  - The record shows no citation text of its own and no related paper DOI;
+    the attribution above is built from its creators, year, title, version,
+    publisher and DOI.
+  - The record lists XT375.ome.tif at 681773226 bytes with
+    md5:cacb394b0c095f0514a9c2ce79166dac, which matches the source file this
+    crop was made from.
