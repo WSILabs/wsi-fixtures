@@ -1,0 +1,90 @@
+source_url: https://zenodo.org/records/19355873
+source_doi: 10.5281/zenodo.19355873 (https://doi.org/10.5281/zenodo.19355873; concept DOI 10.5281/zenodo.19355872)
+source_file: XT375.ome.tif
+source_size_bytes: 681773226 (matches the record's file listing)
+source_md5: cacb394b0c095f0514a9c2ce79166dac (matches the record's checksum)
+source_sha256: 52309b93c640785d3201333ffb79fb48c2bf1903b0453a1441196150b2b47276
+retrieval_date: 2026-12-14
+derivation_date: 2026-12-15
+format: OME-TIFF (BigTIFF; 22-channel 16-bit multiplex immunofluorescence pyramid, 4 levels; no associated images)
+crop_level0: x=2200 y=3120 width=1200 height=1304 (level k = level 0 / 2^k on whole pixels; level 1: x=1100 y=1560 width=600 height=652; level 2: x=550 y=780 width=300 height=326; level 3: x=275 y=390 width=150 height=163)
+size_bytes: 64130881
+sha256: cb88ab1f82eeb48b999c961df6ce992bfb375ca9425fb1f364f73d211ebf2148
+license_spdx: CC-BY-4.0
+license_file: XT375_crop.ome.tif.LICENSE
+tools: Python 3.14.0, tifffile 2026.12.12, imagecodecs 2026.11.11, numpy 2.5.5
+script: scripts/make_xt375_crop.py (python scripts/make_xt375_crop.py XT375.ome.tif fixtures/ome-tiff/XT375_crop.ome.tif; its defaults are the crop above; output is byte-for-byte reproducible)
+attribution_required: |
+  Chen, Jia-Yun; Santagata, Sandro (2026). "Multiplex Immunofluorescence
+  Whole-Slide Imaging of Porcine Kidney Xenografts in Nonhuman Primates
+  (HTG-B and HTG-D)" (Version v1.0) [Data set]. Zenodo.
+  https://doi.org/10.5281/zenodo.19355873. File "XT375.ome.tif"; CC BY 4.0.
+  Cropped (see above).
+citation: |
+  Crop of XT375.ome.tif from Zenodo record 19355873: a porcine kidney
+  xenograft biopsy section imaged by multiplex immunofluorescence on the
+  RareCyte Orion platform (the record's description: one section per file,
+  0.65 um/px, spectrally unmixed). 22 channels (DNA1, AF1_1, CD45, Ki67,
+  CD3e, Podocin, CD20, CD163, CD8a, CD56, NKG2A, PD1_2, CD4, FOXP3, CD68,
+  beta-catenin, CD11b, HLA-DR, CD16, CD31_p, Col III, SMA; OME Channel Names,
+  no Colors), uint16, written by palom 2025.7.1. The source is 682 MB
+  (5712 x 4779 at level 0).
+
+  The crop keeps the source's structure so a reader takes the same code
+  paths: BigTIFF, little-endian; one top-level IFD per channel (1 sample,
+  MINISBLACK, uint16, Deflate, no predictor), each with 3 SubIFDs; 1024x1024
+  tiles at every level (the crop sizes are not multiples of 1024, so every
+  level has partial edge tiles: level 0 is 2x2 tiles, levels 1-3 one
+  partial tile each); the IFDs in the source's order (the 22 level-0 IFDs,
+  then the 22 level-1 SubIFDs, and so on). Every IFD has the source's tag
+  set with the source's types and values: Software "palom 2025.7.1" on
+  channel 0 of each level only, the OME-XML on IFD 0 only, NewSubfileType
+  (LONG, 1) on the SubIFDs only, the resolution rationals as stored (e.g.
+  4294967295/279173 per cm at level 0; tifffile reduces level 3's
+  4294967295/2233383 by 3, so the script restores it), TileOffsets as LONG8
+  and TileByteCounts as LONG on levels 0-2 and LONG8 on level 3. (tifffile
+  would store LONG8 byte counts for the crop's single-tile levels 1 and 2;
+  the script writes LONG there to match the source.) Tiles are re-encoded
+  with Deflate level 6 (imagecodecs/libdeflate, tifffile's default);
+  re-encoding a source tile that way reproduces its bytes exactly, so these
+  are the source's settings. Compressed bytes differ from the source because
+  the tile grid moves with the crop; decoded pixels are identical. Edge
+  tiles are zero-padded as in the source.
+
+  The OME-XML is the source's byte for byte except: Image 0 Pixels
+  SizeX/SizeY (1200/1304) and the root UUID (a UUID derived from the
+  source's UUID and the crop rectangle). The source has no TiffData
+  UUID/FileName and no per-level size annotation; the single
+  <TiffData IFD="0" PlaneCount="22"/> is unchanged.
+
+  Choosing the crop. The crop lies within tissue so that its 16-bit samples
+  and default display windows represent the slide: on level 3 it is 99.5%
+  tissue, 0.5% glass-like (low-autofluorescence) pixels and no unscanned
+  area; at level 0 at most
+  0.7% of any channel's samples are zero. 16-bit tissue compresses to about
+  1.4 bytes per pixel with Deflate and no predictor, which bounds the size
+  at about 1.6 megapixels for 22 channels and 65 MB. The window was the one,
+  of all windows with sides 1200-1344 px on 8-px steps that are at least
+  99.5% tissue on level 3 and whose size, estimated from the source's own
+  tile sizes, is at most 62 MB, that maximizes the smallest per-channel
+  signal fraction. Signal = level-3 pixels above the channel's 99th
+  percentile over the source's glass; fraction of the crop: DNA1 0.823,
+  AF1_1 0.938, CD45 0.438, Ki67 0.611, CD3e 0.759, Podocin 0.624, CD20
+  0.528, CD163 0.605, CD8a 0.959, CD56 0.941, NKG2A 0.902, PD1_2 0.215, CD4
+  0.491, FOXP3 0.708, CD68 0.281, beta-catenin 0.860, CD11b 0.920, HLA-DR
+  0.267, CD16 0.356, CD31_p 0.193, Col III 0.090, SMA 0.298.
+
+  Verified with tifffile: every channel and level pixel-identical to the
+  source region, read both through tifffile's series levels and by inflating
+  the crop's tiles with Python's zlib, against the source's tiles inflated
+  with Python's zlib; tag set, types, counts and static values of all 88
+  IFDs equal to the source's; IFD order the source's; series read as the
+  source's (one series, CYX, 4 levels, shapes (22, 1304, 1200) down to
+  (22, 163, 150)).
+
+  Size: 47.85 MB level 0, 12.18 MB level 1, 3.20 MB level 2, 0.87 MB
+  level 3, 0.03 MB header/IFDs/offset tables/OME-XML (64.13 MB in all; 22
+  channels, so about 2.2 MB per channel at level 0).
+
+  For WSILabs/wsireader #42 step 2 (16-bit multichannel fluorescence
+  OME-TIFF).
