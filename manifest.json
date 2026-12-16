@@ -1,5 +1,5 @@
 {
-  "version": "v11",
+  "version": "v12",
   "fixtures": [
     {
       "path": "fixtures/svs/CMU-1-Small-Region.svs",
@@ -1520,6 +1520,16 @@
       "license_spdx": "CC-BY-4.0",
       "license_file": "fixtures/dicom/IDC-HTAN-OHSU.LICENSE",
       "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/ome-tiff/LuCa-7color_crop.ome.tiff",
+      "size": 53164557,
+      "sha256": "b55cd6cb18a9f61924027438517a9185f36888a3fff622303e41c25727d31070",
+      "source_url": "https://downloads.openmicroscopy.org/images/OME-TIFF/2016-06/sub-resolutions/Fluorescence/LuCa-7color_Scan1.ome.tiff",
+      "retrieval_date": "2026-12-15",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/ome-tiff/LuCa-7color_crop.ome.tiff.LICENSE",
+      "tarball_asset": "ome-tiff.tar"
     }
   ]
 }
