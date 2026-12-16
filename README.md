@@ -35,12 +35,14 @@ contributed under CC-BY-4.0 (see `manifest.json` for the authoritative list):
 | `fixtures/dicom/IDC-TCGA-STAD/` | 37.09 MB | DICOM WSM (Aperio → PixelMed conversion; JPEG 2000) | CC-BY-3.0 |
 | `fixtures/dicom/IDC-TCGA-HNSC/` | 3.09 MB | DICOM WSM (JPEG 2000 level + an uncompressed instance covering a different extent) | CC-BY-3.0 |
 | `fixtures/dicom/IDC-HTAN-OHSU/` | 131.74 MB | DICOM WSM multiplex fluorescence (12 channels × 5 levels, 8-bit, uncompressed) | CC-BY-4.0 |
+| `fixtures/dicom/IDC-HTAN-WUSTL/` | 0.46 MB | DICOM WSM imaging mass cytometry (27 channels × 1 level of 84×54, 16-bit, uncompressed) | CC-BY-4.0 |
+| `fixtures/dicom/IDC-HTAN-TNP-SARDANA/` | 31.76 MB | DICOM WSM multiplex fluorescence (40 channels, the series' coarsest level 817×848 only, 16-bit, JPEG 2000 lossless) | CC-BY-4.0 |
 | `fixtures/ome-tiff/LuCa-7color_crop.ome.tiff` | 50.70 MB | OME-TIFF multichannel fluorescence (5 channels × 6 levels, 8-bit, LZW; crop of an OME sample, Bio-Formats layout) | CC-BY-4.0 |
 | `fixtures/ome-tiff/XT375_crop.ome.tif` | 61.16 MB | OME-TIFF multiplex fluorescence (22 channels × 4 levels, 16-bit, Deflate, 1024×1024 tiles; crop of a Zenodo dataset, palom layout) | CC-BY-4.0 |
 
 Each fixture has a sibling `<name>.LICENSE` with the verbatim license
 deed and `<name>.PROVENANCE` recording source, SHA-256, and retrieval
-date. Most fixtures are CC0; the four `IDC-*` series (CC BY 3.0/4.0, attribution to IDC and the collection DOI in their `.LICENSE`), `LuCa-7color_crop.ome.tiff` (CC BY 4.0, attribution to the OME Consortium and PerkinElmer in its `.LICENSE`), `XT375_crop.ome.tif` (CC BY 4.0, attribution to the Zenodo dataset by Jia-Yun Chen and Sandro Santagata in its `.LICENSE`), `scan_621_grundium_dicom`, the four `590_crop_*`
+date. Most fixtures are CC0; the six `IDC-*` series (CC BY 3.0/4.0, attribution to IDC and the collection DOI in their `.LICENSE`), `LuCa-7color_crop.ome.tiff` (CC BY 4.0, attribution to the OME Consortium and PerkinElmer in its `.LICENSE`), `XT375_crop.ome.tif` (CC BY 4.0, attribution to the Zenodo dataset by Jia-Yun Chen and Sandro Santagata in its `.LICENSE`), `scan_621_grundium_dicom`, the four `590_crop_*`
 ImageScope-export crops, and `239551.svs` are original work contributed under
 CC-BY-4.0 and **require attribution** (see their `.LICENSE`).
 DICOM fixtures are directories of `.dcm` instances (the sidecars sit next to
@@ -50,7 +52,7 @@ same name beside it; the sidecars sit next to the `.mrxs` file.
 ## How CI consumers use this
 
 Each GitHub Release hosts per-format tarballs; releases are cumulative, so the
-latest tag holds the whole corpus. The current release is **`v13`**:
+latest tag holds the whole corpus. The current release is **`v14`**:
 - `svs.tar` (~63 MB)
 - `ndpi.tar` (~189 MB)
 - `philips-tiff.tar` (~278 MB)
@@ -61,7 +63,7 @@ latest tag holds the whole corpus. The current release is **`v13`**:
 - `dicom.tar` (~115 MB): 3DHISTECH-JP2K, 3DHISTECH-HTJ2K, Leica-4
 - `dicom-grundium.tar` (~340 MB): scan_621_grundium_dicom
 - `mrxs.tar` (~168 MB): CMU-1-Saved-1_2, CMU-1-Saved-1_16
-- `dicom-idc.tar` (~194 MB): IDC-TCGA-LUAD, IDC-TCGA-STAD, IDC-TCGA-HNSC, IDC-HTAN-OHSU
+- `dicom-idc.tar` (~224 MB): IDC-TCGA-LUAD, IDC-TCGA-STAD, IDC-TCGA-HNSC, IDC-HTAN-OHSU, IDC-HTAN-WUSTL, IDC-HTAN-TNP-SARDANA (new in `v14`: 16-bit fluorescence, uncompressed and JPEG 2000)
 
 Each tarball preserves the in-repo directory structure: `tar xf
 svs.tar` extracts to `svs/CMU-1-Small-Region.svs`. Consumers should pull only
@@ -79,7 +81,7 @@ Example GitHub Actions step:
   run: |
     mkdir -p sample_files
     cd sample_files
-    gh release download v13 --repo wsilabs/wsi-fixtures \
+    gh release download v14 --repo wsilabs/wsi-fixtures \
       --pattern 'svs.tar' --pattern 'ndpi.tar'   # only what you need
     for t in *.tar; do tar xf "$t" && rm "$t"; done
   env:
