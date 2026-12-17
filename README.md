@@ -29,6 +29,7 @@ contributed under CC-BY-4.0 (see `manifest.json` for the authoritative list):
 | `fixtures/dicom/3DHISTECH-HTJ2K/` | 4.74 MB | DICOM WSM (HTJ2K, derived) | CC0-1.0 |
 | `fixtures/dicom/scan_621_grundium_dicom/` | 340.16 MB | DICOM WSM (JPEG-baseline) | CC-BY-4.0 |
 | `fixtures/dicom/Leica-4/` | 107.56 MB | DICOM WSM (TILED_SPARSE, JPEG; Leica GT450) | CC0-1.0 |
+| `fixtures/dicom/3DHISTECH-ZSTACK-crop/` | 29.78 MB | DICOM WSM brightfield Z-stack (5 focal planes 1 µm apart + an extended-depth-of-field image of every level, 10 levels from 8192×4096, JPEG, TILED_FULL, level 0 Z-stack in a two-part concatenation; crop of a WG-26 Connectathon dataset, 3DHISTECH Pannoramic MIDI) | CC-BY-4.0 |
 | `fixtures/mrxs/CMU-1-Saved-1_2.mrxs` + folder | 162.17 MB | 3DHISTECH MIRAX (quick save at 1/2) | CC0-1.0 |
 | `fixtures/mrxs/CMU-1-Saved-1_16.mrxs` + folder | 5.42 MB | 3DHISTECH MIRAX (quick save at 1/16) | CC0-1.0 |
 | `fixtures/dicom/IDC-TCGA-LUAD/` | 31.15 MB | DICOM WSM (Aperio → PixelMed conversion; JPEG, RGB) | CC-BY-3.0 |
@@ -43,7 +44,7 @@ contributed under CC-BY-4.0 (see `manifest.json` for the authoritative list):
 
 Each fixture has a sibling `<name>.LICENSE` with the verbatim license
 deed and `<name>.PROVENANCE` recording source, SHA-256, and retrieval
-date. Most fixtures are CC0; the six `IDC-*` series (CC BY 3.0/4.0, attribution to IDC and the collection DOI in their `.LICENSE`), `LuCa-7color_crop.ome.tiff` (CC BY 4.0, attribution to the OME Consortium and PerkinElmer in its `.LICENSE`), `XT375_crop.ome.tif` (CC BY 4.0, attribution to the Zenodo dataset by Jia-Yun Chen and Sandro Santagata in its `.LICENSE`), `retina_large_crop.ome.tiff` (CC BY 4.0, attribution to the OME Consortium and Andor Bitplane in its `.LICENSE`), `scan_621_grundium_dicom`, the four `590_crop_*`
+date. Most fixtures are CC0; the six `IDC-*` series (CC BY 3.0/4.0, attribution to IDC and the collection DOI in their `.LICENSE`), `LuCa-7color_crop.ome.tiff` (CC BY 4.0, attribution to the OME Consortium and PerkinElmer in its `.LICENSE`), `XT375_crop.ome.tif` (CC BY 4.0, attribution to the Zenodo dataset by Jia-Yun Chen and Sandro Santagata in its `.LICENSE`), `retina_large_crop.ome.tiff` (CC BY 4.0, attribution to the OME Consortium and Andor Bitplane in its `.LICENSE`), `3DHISTECH-ZSTACK-crop` (CC BY 4.0, attribution to the DICOM WG-26 2025 Connectathon dataset published by NEMA in its `.LICENSE`), `scan_621_grundium_dicom`, the four `590_crop_*`
 ImageScope-export crops, and `239551.svs` are original work contributed under
 CC-BY-4.0 and **require attribution** (see their `.LICENSE`).
 DICOM fixtures are directories of `.dcm` instances (the sidecars sit next to
@@ -53,15 +54,15 @@ same name beside it; the sidecars sit next to the `.mrxs` file.
 ## How CI consumers use this
 
 Each GitHub Release hosts per-format tarballs; releases are cumulative, so the
-latest tag holds the whole corpus. The current release is **`v15`**:
+latest tag holds the whole corpus. The current release is **`v16`**:
 - `svs.tar` (~63 MB)
 - `ndpi.tar` (~189 MB)
 - `philips-tiff.tar` (~278 MB)
 - `generic-tiff.tar` (~2 MB)
-- `ome-tiff.tar` (~128 MB): CMU-1-Small-Region, LuCa-7color_crop, XT375_crop, retina_large_crop (new in `v15`: a Z-stack of 2 channels × 64 focal planes)
+- `ome-tiff.tar` (~128 MB): CMU-1-Small-Region, LuCa-7color_crop, XT375_crop, retina_large_crop (a Z-stack of 2 channels × 64 focal planes)
 - `bif.tar` (~217 MB)
 - `cog-wsi.tar` (~2 MB)
-- `dicom.tar` (~115 MB): 3DHISTECH-JP2K, 3DHISTECH-HTJ2K, Leica-4
+- `dicom.tar` (~143 MB): 3DHISTECH-JP2K, 3DHISTECH-HTJ2K, Leica-4, 3DHISTECH-ZSTACK-crop (new in `v16`: a Z-stack of 5 focal planes plus its extended-depth-of-field image)
 - `dicom-grundium.tar` (~340 MB): scan_621_grundium_dicom
 - `mrxs.tar` (~168 MB): CMU-1-Saved-1_2, CMU-1-Saved-1_16
 - `dicom-idc.tar` (~224 MB): IDC-TCGA-LUAD, IDC-TCGA-STAD, IDC-TCGA-HNSC, IDC-HTAN-OHSU, IDC-HTAN-WUSTL, IDC-HTAN-TNP-SARDANA

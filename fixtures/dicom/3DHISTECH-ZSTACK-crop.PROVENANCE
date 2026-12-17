@@ -1,0 +1,64 @@
+source_url: ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG26/WG26Connectathon2025_SP/images/25SP_3DHISTECH^NOLIS_BF_ZSTACK [95369d6b1530df5c]/20250326 140000 [NOLIS BF ZSTACK - NOLIS BF ZSTACK]/Series 000 [SM]/
+source_series: 2.25.91079874586216225907992461759926770079 (24 instances: 10 extended-depth-of-field (EDF) levels, 10 Z-stack levels with level 0 in two concatenation parts, a label, an overview and a thumbnail). The folder holds a second complete series with identical frames, but its overview JPEG is damaged (two SOI markers, no EOI); this one's is intact.
+retrieval_date: 2026-12-17
+derivation_date: 2026-12-17
+format: DICOM VL Whole Slide Microscopy, brightfield (3DHISTECH Kft. Pannoramic MIDI), TILED_FULL, JPEG baseline transfer syntax, 1024 x 1024 frames. Every level stored twice in one series: a Z-stack instance holding 5 focal planes 1 um apart (ExtendedDepthOfField NO, TotalPixelMatrixFocalPlanes 5, SpacingBetweenSlices 0.001 mm) and its EDF image (ExtendedDepthOfField YES). 10 levels, 8192 x 4096 down to 16 x 8 (source: 48128 x 68608 at 0.191 um/px).
+crop_level0: x=0 y=16384 width=8192 height=4096 (level k = level 0 / 2^k on whole pixels). Chosen at the scan's left edge so it holds both tissue and blank tiles: 3DHISTECH stores blank tiles (levels 0-3) as one canned progressive 4:2:0 JPEG, under the baseline transfer syntax; the crop keeps 24 of them at level 0 (4 per plane and the EDF image).
+instances: 24 (29784614 bytes); per-file SHA-256 in manifest.json; files named by their new SOP Instance UID
+license_spdx: CC-BY-4.0
+license_file: 3DHISTECH-ZSTACK-crop.LICENSE
+tools: Python 3.14.0, pydicom 3.0.2, Pillow 13.0.0 (libjpeg-turbo 3.2.0), numpy 2.5.5
+script: scripts/make_dicom_zstack_crop.py (python scripts/make_dicom_zstack_crop.py SOURCE_DIR fixtures/dicom/3DHISTECH-ZSTACK-crop; its defaults are the series and crop above; output is byte-for-byte reproducible with these tool versions)
+attribution_required: |
+  "25SP_3DHISTECH^NOLIS_BF_ZSTACK", DICOM WG-26 (Pathology) 2025
+  Connectathon shared-pathology dataset, published by NEMA under CC BY 4.0.
+  Cropped (see above).
+citation: |
+  Crop of the 3DHISTECH Z-stack from the DICOM WG-26 2025 Connectathon
+  (7.28 GB, 68 files, 5 series of one scan acquired 2024-08-07): a
+  brightfield H&E section scanned at 5 focal planes 1 um apart, stored as
+  DICOM VL Whole Slide Microscopy with each level twice, as a Z-stack and
+  as its EDF image.
+
+  What is kept: every instance of the series and every attribute, except
+  what the crop changes: Total Pixel Matrix Columns/Rows, Number of
+  Frames, Imaged Volume Width/Height (the crop's extent, at every level),
+  the Total Pixel Matrix Origin (moved to the crop's corner along Image
+  Orientation (Slide), -1 0 0 / 0 1 0), Concatenation Frame Offset Number,
+  and the UIDs. New UIDs (2.25 + 128 bits of SHA-256 of the source UID and
+  the crop): SOP Instance, Media Storage SOP Instance, Series Instance,
+  Concatenation, SOP Instance UID of Concatenation Source and Dimension
+  Organization UIDs, everywhere they occur (the thumbnail references the
+  volume instances). Study, Frame of Reference and Specimen UIDs are the
+  source's. Rows/Columns (1024 x 1024), the transfer syntax, the photometric
+  interpretation (YBR_FULL_422) and the lossy-compression attributes are
+  the source's. Level 0's Z-stack stays a concatenation of two instances
+  (117 + 43 frames, in the source's 11545 : 15745 proportion), split inside
+  focal plane 3 as in the source, without In-concatenation Total Number.
+  Basic Offset Tables are filled, as in the source.
+
+  Frames: at levels 0-4 the crop's corner falls on a tile corner, and its
+  frames are the source's, byte for byte (edge frames keep the source
+  pixels past the crop's edge). At levels 5-9 (256 x 128 down to 16 x 8)
+  the crop sits inside one source tile; it was decoded, padded with white
+  past its edge (as the source pads its small levels), and re-encoded as
+  a 1024 x 1024 baseline 4:2:2 JPEG with the source frame's quantization
+  tables and comment, without a JFIF marker (the source frames have none).
+  Decoded, those levels are within 12 levels of the source region (mean
+  difference under 2).
+
+  The label (1577 x 1250), overview (2000 x 5585) and thumbnail keep their
+  pixel data byte for byte. The thumbnail pictures the whole slide area
+  (about 22 x 50 mm), not the scanned region, and its Total Pixel Matrix
+  Columns/Rows are swapped against its frame (2024 x 896 for an 896 x 2024
+  JPEG); both kept as scanned.
+
+  Verified by the script: every copied frame byte-identical to its source
+  frame, every re-encoded frame decoded within the bounds above, frame
+  counts and concatenation offsets, and no source UID left among those
+  replaced. Checked with wsireader (#42 step 6): two pyramids, the EDF
+  image and the 5-plane Z-stack, 10 levels each; every one of the 294 raw
+  tiles equal to pydicom's frames placed in TILED_FULL order; Validate
+  clean.
+
+  For WSILabs/wsireader #85 / #42 step 6 (DICOM focal planes).
