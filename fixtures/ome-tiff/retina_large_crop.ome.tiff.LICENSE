@@ -1,0 +1,66 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+You are free to:
+  - Share — copy and redistribute the material in any medium or format
+  - Adapt — remix, transform, and build upon the material for any purpose,
+    even commercially.
+
+Under the following terms:
+  - Attribution — You must give appropriate credit, provide a link to the
+    license, and indicate if changes were made. You may do so in any reasonable
+    manner, but not in any way that suggests the licensor endorses you or your
+    use.
+
+Required attribution:
+  "retina_large.ome.tiff", sample OME-TIFF file (c) by the OME Consortium,
+  derived from the sample Imaris file "retina_large.ims" (c) Andor Bitplane;
+  both licensed under CC BY 4.0.
+  Source: https://downloads.openmicroscopy.org/images/OME-TIFF/2016-06/sub-resolutions/Z-stack/retina_large.ome.tiff
+  Changes: this file is a crop. The same 576 x 384 px region (level 0
+  origin x=392, y=576) was cut from every plane of every pyramid level (and
+  the matching 72 x 48 region of the second, 1/8-scale image) and rewritten
+  with tifffile; pixels and palettes are unchanged, and the OME-XML differs
+  only in the image sizes, the pyramid sizes and the file UUID/FileName.
+  See retina_large_crop.ome.tiff.PROVENANCE.
+
+No additional restrictions — You may not apply legal terms or technological
+measures that legally restrict others from doing anything the license permits.
+
+The licensed material is provided as-is, without warranties; see Section 5
+(Disclaimer of Warranties and Limitation of Liability) of the legal code.
+
+For the full legal code, see:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+License confirmed 2026-12-16 from the source directory
+https://downloads.openmicroscopy.org/images/OME-TIFF/2016-06/sub-resolutions/Z-stack/
+(its COPYING file is the CC BY 4.0 legal code). Its readme.txt, verbatim:
+
+  Sample OME-TIFF file (c) by the OME Consortiun
+
+  This file was derived from an Imaris IMS file from Bitplane
+  available at
+  https://downloads.openmicroscopy.org/images/Imaris-IMS/eliana/.
+
+  This file was converted into OME-TIFF including sub-resolutions
+  using the Bio-Formats 6.0.0-rc1 command-line conversion tool.
+
+  This file is licensed under a
+  Creative Commons Attribution 4.0 International License.
+
+  You should have received a copy of the license along with this
+  work. If not, see <http://creativecommons.org/licenses/by/4.0/>.
+
+The upstream Imaris file's notice, from
+https://downloads.openmicroscopy.org/images/Imaris-IMS/eliana/readme.txt
+(same CC BY 4.0 COPYING file), verbatim:
+
+  Sample Imaris files (c) by Andor Bitplane
+
+  See https://github.com/openmicroscopy/bioformats/pull/2928
+
+  These files are licensed under a
+  Creative Commons Attribution 4.0 International License.
+
+  You should have received a copy of the license along with this
+  work. If not, see <http://creativecommons.org/licenses/by/4.0/>.

@@ -1,0 +1,64 @@
+source_url: https://downloads.openmicroscopy.org/images/OME-TIFF/2016-06/sub-resolutions/Z-stack/retina_large.ome.tiff
+source_readme: https://downloads.openmicroscopy.org/images/OME-TIFF/2016-06/sub-resolutions/Z-stack/readme.txt
+source_file: retina_large.ome.tiff
+source_size_bytes: 225188303 (matches the server's Content-Length; server Last-Modified 2019-02-10 20:57:36 GMT)
+source_sha256: dad5c9fca085e277b6deee9ec198725513c36111f772ad01f523f6e2bde6447c
+upstream: retina_large.ims, Imaris sample file (c) Andor Bitplane, CC BY 4.0, https://downloads.openmicroscopy.org/images/Imaris-IMS/eliana/
+retrieval_date: 2026-04-29 (local copy, by file date; size checked against the server 2026-12-16)
+derivation_date: 2026-12-16
+format: OME-TIFF (classic TIFF; confocal Z-stack, 2 channels x 64 focal planes, 8-bit palette planes, 3 levels; plus a second Image of 2 x 32 planes at 1/8 scale)
+crop_level0: x=392 y=576 width=576 height=384 (level k = level 0 / 2^k on whole pixels; the second Image = level 0 / 8: x=49 y=72 width=72 height=48)
+size_bytes: 13658052
+sha256: 06ee01bfe39f2fcbef997e17f8eceaea691991d5d6fab28cdbccf0610da756cc
+license_spdx: CC-BY-4.0
+license_file: retina_large_crop.ome.tiff.LICENSE
+tools: Python 3.14.0, tifffile 2026.12.12, imagecodecs 2026.11.11, numpy 2.5.5
+script: scripts/make_retina_crop.py (python scripts/make_retina_crop.py retina_large.ome.tiff fixtures/ome-tiff/retina_large_crop.ome.tiff; its defaults are the crop above; output is byte-for-byte reproducible when written under this file name, which the OME-XML records)
+attribution_required: |
+  "retina_large.ome.tiff", sample OME-TIFF file (c) by the OME Consortium,
+  derived from the sample Imaris file "retina_large.ims" (c) Andor
+  Bitplane; both CC BY 4.0. Cropped (see above).
+citation: |
+  Crop of the OME sample retina_large.ome.tiff: a confocal Z-stack of a
+  retina (Imaris 5.5 dataset "m1193.pic", LSM, 63x 1.3 NA; 2 channels with
+  OME Channel Colors red and green, no names; 64 focal planes 0.2 um apart;
+  2048 x 1567 at 0.0229 um/px) that Bio-Formats 6.0.0-rc1 converted to
+  OME-TIFF with sub-resolutions. The source is 225 MB.
+
+  The crop keeps the source's structure so a reader takes the same code
+  paths: classic little-endian TIFF; 192 top-level IFDs, first Image 0's
+  128 planes in DimensionOrder XYZCT (IFD = 64 x channel + z), each with 2
+  SubIFDs (levels 1-2), then Image 1's 64 planes (Imaris' second resolution
+  level, 2 x 32 planes, PhysicalSizeZ 0.4 um) each with an empty SubIFDs
+  tag. Every plane: 1 sample, uint8, PhotometricInterpretation 3 (palette)
+  with the source's ColorMap (channel 0 red = index x 256, channel 1 green =
+  index x 256, other components 0), Adobe Deflate (8), no predictor, one row
+  per strip. Every IFD has the source's tag set with the source's types and
+  values (Software "OME Bio-Formats 6.0.0-rc1", resolution rationals,
+  PlanarConfiguration, SampleFormat, NewSubfileType as SHORT on SubIFDs,
+  StripByteCounts as LONG, the ImageJ-style ImageDescription on every IFD
+  after the first). Strip data are re-encoded (zlib level 9), so compressed
+  bytes differ from the source; decoded pixels are identical.
+
+  The OME-XML is the source's byte for byte except: both Images' Pixels
+  SizeX/SizeY (576 x 384 and 72 x 48), the PyramidResolution sizes for
+  levels 1-2, and the file identity (root UUID and the 192 TiffData
+  UUID/FileName elements now name this file, with a UUID derived from the
+  source's UUID and the crop rectangle). The TiffData IFD/FirstC/FirstZ
+  mapping is unchanged. OriginalMetadata annotations (e.g. Imaris' X 2048)
+  are kept as they describe the source.
+
+  Crop chosen on Image 1 (1/8 scale) as the 72 x 48 window (whole pixels,
+  so origin and size are multiples of 8 at level 0) maximizing the smaller
+  of the two channels' mean signal over all focal planes: 18.2 (red) and
+  18.0 (green). Verified: every page of every level pixel-identical to the
+  source region (source strips inflated directly with zlib, independently
+  of tifffile), every IFD's tags as the source's, and both OME series read
+  back with tifffile as the source's cropped (series 0 CZYX 2 x 64, 3
+  levels; series 1 CZYX 2 x 32).
+
+  Size: 13.66 MB in all: 8.47 MB level 0 strips, 3.46 MB levels 1-2,
+  0.12 MB Image 1, and 1.61 MB of IFDs, strip offset/count tables (one
+  strip per row), ColorMaps (1.5 KB per IFD) and the OME-XML.
+
+  For WSILabs/wsireader #42 step 5 (OME-TIFF focal planes).
