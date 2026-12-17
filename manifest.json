@@ -1,5 +1,5 @@
 {
-  "version": "v15",
+  "version": "v16",
   "fixtures": [
     {
       "path": "fixtures/svs/CMU-1-Small-Region.svs",
@@ -339,6 +339,246 @@
       "retrieval_date": "2026-12-11",
       "license_spdx": "CC0-1.0",
       "license_file": "fixtures/dicom/Leica-4.LICENSE",
+      "tarball_asset": "dicom.tar"
+    },
+    {
+      "path": "fixtures/dicom/3DHISTECH-ZSTACK-crop/2.25.11078984803134207428628463376289537264.dcm",
+      "size": 3528886,
+      "sha256": "bc9322709c337d75eb54d734fb26d2dcd1cd3f8f86f4e5ee3ac2e22b43f08581",
+      "source_url": "ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG26/WG26Connectathon2025_SP/images/25SP_3DHISTECH^NOLIS_BF_ZSTACK [95369d6b1530df5c]/20250326 140000 [NOLIS BF ZSTACK - NOLIS BF ZSTACK]/Series 000 [SM]/",
+      "retrieval_date": "2026-12-17",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/3DHISTECH-ZSTACK-crop.LICENSE",
+      "tarball_asset": "dicom.tar"
+    },
+    {
+      "path": "fixtures/dicom/3DHISTECH-ZSTACK-crop/2.25.111395055000211617381950244001423089986.dcm",
+      "size": 89614,
+      "sha256": "0d63f93ae856a02cc1959691f297d3f6b4157964ceca2f9ee468445081252381",
+      "source_url": "ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG26/WG26Connectathon2025_SP/images/25SP_3DHISTECH^NOLIS_BF_ZSTACK [95369d6b1530df5c]/20250326 140000 [NOLIS BF ZSTACK - NOLIS BF ZSTACK]/Series 000 [SM]/",
+      "retrieval_date": "2026-12-17",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/3DHISTECH-ZSTACK-crop.LICENSE",
+      "tarball_asset": "dicom.tar"
+    },
+    {
+      "path": "fixtures/dicom/3DHISTECH-ZSTACK-crop/2.25.112711278706391794250864771717671101563.dcm",
+      "size": 178594,
+      "sha256": "e238e6e594ed72573839a7b15f28fc8cfc92ee1d88b25eb5032a1e1a607d779f",
+      "source_url": "ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG26/WG26Connectathon2025_SP/images/25SP_3DHISTECH^NOLIS_BF_ZSTACK [95369d6b1530df5c]/20250326 140000 [NOLIS BF ZSTACK - NOLIS BF ZSTACK]/Series 000 [SM]/",
+      "retrieval_date": "2026-12-17",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/3DHISTECH-ZSTACK-crop.LICENSE",
+      "tarball_asset": "dicom.tar"
+    },
+    {
+      "path": "fixtures/dicom/3DHISTECH-ZSTACK-crop/2.25.115264649006475911044150971546410551929.dcm",
+      "size": 174682,
+      "sha256": "658ac044446c770dc0b9dd0ef07d2f8019084d1aaafec8e71e9124210c44df03",
+      "source_url": "ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG26/WG26Connectathon2025_SP/images/25SP_3DHISTECH^NOLIS_BF_ZSTACK [95369d6b1530df5c]/20250326 140000 [NOLIS BF ZSTACK - NOLIS BF ZSTACK]/Series 000 [SM]/",
+      "retrieval_date": "2026-12-17",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/3DHISTECH-ZSTACK-crop.LICENSE",
+      "tarball_asset": "dicom.tar"
+    },
+    {
+      "path": "fixtures/dicom/3DHISTECH-ZSTACK-crop/2.25.130895128420990076170303808625333903306.dcm",
+      "size": 238926,
+      "sha256": "b29ec90f965e33438d8f6d507acd305bfd9e8932e40d365e2f8ea715d21bad4e",
+      "source_url": "ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG26/WG26Connectathon2025_SP/images/25SP_3DHISTECH^NOLIS_BF_ZSTACK [95369d6b1530df5c]/20250326 140000 [NOLIS BF ZSTACK - NOLIS BF ZSTACK]/Series 000 [SM]/",
+      "retrieval_date": "2026-12-17",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/3DHISTECH-ZSTACK-crop.LICENSE",
+      "tarball_asset": "dicom.tar"
+    },
+    {
+      "path": "fixtures/dicom/3DHISTECH-ZSTACK-crop/2.25.149854665279787041494874250556852196904.dcm",
+      "size": 189208,
+      "sha256": "a91c51bca3baecac974919538244821ef6d584c6464ef5b731875d442993c095",
+      "source_url": "ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG26/WG26Connectathon2025_SP/images/25SP_3DHISTECH^NOLIS_BF_ZSTACK [95369d6b1530df5c]/20250326 140000 [NOLIS BF ZSTACK - NOLIS BF ZSTACK]/Series 000 [SM]/",
+      "retrieval_date": "2026-12-17",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/3DHISTECH-ZSTACK-crop.LICENSE",
+      "tarball_asset": "dicom.tar"
+    },
+    {
+      "path": "fixtures/dicom/3DHISTECH-ZSTACK-crop/2.25.159324330842981573103425191607487438198.dcm",
+      "size": 859424,
+      "sha256": "9e2bbb3deffebe666a3ac238aeabf7c8a1b88a0f7e3aca97563c779e398d5916",
+      "source_url": "ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG26/WG26Connectathon2025_SP/images/25SP_3DHISTECH^NOLIS_BF_ZSTACK [95369d6b1530df5c]/20250326 140000 [NOLIS BF ZSTACK - NOLIS BF ZSTACK]/Series 000 [SM]/",
+      "retrieval_date": "2026-12-17",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/3DHISTECH-ZSTACK-crop.LICENSE",
+      "tarball_asset": "dicom.tar"
+    },
+    {
+      "path": "fixtures/dicom/3DHISTECH-ZSTACK-crop/2.25.187305809290906151631557663263997557739.dcm",
+      "size": 891986,
+      "sha256": "66a6f14770543b3875ea5c848b0ef9bfce6dfbe408d8556ccd698f5999571bb5",
+      "source_url": "ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG26/WG26Connectathon2025_SP/images/25SP_3DHISTECH^NOLIS_BF_ZSTACK [95369d6b1530df5c]/20250326 140000 [NOLIS BF ZSTACK - NOLIS BF ZSTACK]/Series 000 [SM]/",
+      "retrieval_date": "2026-12-17",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/3DHISTECH-ZSTACK-crop.LICENSE",
+      "tarball_asset": "dicom.tar"
+    },
+    {
+      "path": "fixtures/dicom/3DHISTECH-ZSTACK-crop/2.25.201482571296834352288378510335719092686.dcm",
+      "size": 277516,
+      "sha256": "c949530e67788f10e7765ed8203791b2a0557e1dd4cef3136e10ef4c3f032df5",
+      "source_url": "ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG26/WG26Connectathon2025_SP/images/25SP_3DHISTECH^NOLIS_BF_ZSTACK [95369d6b1530df5c]/20250326 140000 [NOLIS BF ZSTACK - NOLIS BF ZSTACK]/Series 000 [SM]/",
+      "retrieval_date": "2026-12-17",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/3DHISTECH-ZSTACK-crop.LICENSE",
+      "tarball_asset": "dicom.tar"
+    },
+    {
+      "path": "fixtures/dicom/3DHISTECH-ZSTACK-crop/2.25.202159573714181427456912510452993104206.dcm",
+      "size": 174372,
+      "sha256": "a4b3b3a3cb87e61b86e077d6a70fed45c5b6eb051d028de3f6f95985921d64e6",
+      "source_url": "ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG26/WG26Connectathon2025_SP/images/25SP_3DHISTECH^NOLIS_BF_ZSTACK [95369d6b1530df5c]/20250326 140000 [NOLIS BF ZSTACK - NOLIS BF ZSTACK]/Series 000 [SM]/",
+      "retrieval_date": "2026-12-17",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/3DHISTECH-ZSTACK-crop.LICENSE",
+      "tarball_asset": "dicom.tar"
+    },
+    {
+      "path": "fixtures/dicom/3DHISTECH-ZSTACK-crop/2.25.21314839240293416959547333007099818976.dcm",
+      "size": 903300,
+      "sha256": "b0aba829d49634282be0394712151b9314f1b0fef1b48ff22aa339a4cdea738e",
+      "source_url": "ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG26/WG26Connectathon2025_SP/images/25SP_3DHISTECH^NOLIS_BF_ZSTACK [95369d6b1530df5c]/20250326 140000 [NOLIS BF ZSTACK - NOLIS BF ZSTACK]/Series 000 [SM]/",
+      "retrieval_date": "2026-12-17",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/3DHISTECH-ZSTACK-crop.LICENSE",
+      "tarball_asset": "dicom.tar"
+    },
+    {
+      "path": "fixtures/dicom/3DHISTECH-ZSTACK-crop/2.25.213259572930994347474704966408564618517.dcm",
+      "size": 4597490,
+      "sha256": "1ad804fead64f3a1c7c39e934a210d561c99ccca106bceb5b0e2655d5b84403c",
+      "source_url": "ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG26/WG26Connectathon2025_SP/images/25SP_3DHISTECH^NOLIS_BF_ZSTACK [95369d6b1530df5c]/20250326 140000 [NOLIS BF ZSTACK - NOLIS BF ZSTACK]/Series 000 [SM]/",
+      "retrieval_date": "2026-12-17",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/3DHISTECH-ZSTACK-crop.LICENSE",
+      "tarball_asset": "dicom.tar"
+    },
+    {
+      "path": "fixtures/dicom/3DHISTECH-ZSTACK-crop/2.25.226998998476947564959651654270719099674.dcm",
+      "size": 89676,
+      "sha256": "0addfdb8816672bbb3eeaec099d2522a2f67fea0f11a3c3d134a82f0d4138f9e",
+      "source_url": "ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG26/WG26Connectathon2025_SP/images/25SP_3DHISTECH^NOLIS_BF_ZSTACK [95369d6b1530df5c]/20250326 140000 [NOLIS BF ZSTACK - NOLIS BF ZSTACK]/Series 000 [SM]/",
+      "retrieval_date": "2026-12-17",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/3DHISTECH-ZSTACK-crop.LICENSE",
+      "tarball_asset": "dicom.tar"
+    },
+    {
+      "path": "fixtures/dicom/3DHISTECH-ZSTACK-crop/2.25.228943868736605366669525621783391694801.dcm",
+      "size": 158888,
+      "sha256": "62e89aaf8224c7d43708f59d0176aaf974bc9d621d005531a143e477ac32908c",
+      "source_url": "ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG26/WG26Connectathon2025_SP/images/25SP_3DHISTECH^NOLIS_BF_ZSTACK [95369d6b1530df5c]/20250326 140000 [NOLIS BF ZSTACK - NOLIS BF ZSTACK]/Series 000 [SM]/",
+      "retrieval_date": "2026-12-17",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/3DHISTECH-ZSTACK-crop.LICENSE",
+      "tarball_asset": "dicom.tar"
+    },
+    {
+      "path": "fixtures/dicom/3DHISTECH-ZSTACK-crop/2.25.238522574866370970887650970153441956790.dcm",
+      "size": 89858,
+      "sha256": "d2d6d13df312357c4e517cbe17c60850b4f82a5e5bc20ff1dcdc5efcfcc75141",
+      "source_url": "ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG26/WG26Connectathon2025_SP/images/25SP_3DHISTECH^NOLIS_BF_ZSTACK [95369d6b1530df5c]/20250326 140000 [NOLIS BF ZSTACK - NOLIS BF ZSTACK]/Series 000 [SM]/",
+      "retrieval_date": "2026-12-17",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/3DHISTECH-ZSTACK-crop.LICENSE",
+      "tarball_asset": "dicom.tar"
+    },
+    {
+      "path": "fixtures/dicom/3DHISTECH-ZSTACK-crop/2.25.259375953333588226495572588253420975302.dcm",
+      "size": 278968,
+      "sha256": "45a063c487068308c56aa501fd5be0d61298a7003479f4f74878f53c0a71e8da",
+      "source_url": "ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG26/WG26Connectathon2025_SP/images/25SP_3DHISTECH^NOLIS_BF_ZSTACK [95369d6b1530df5c]/20250326 140000 [NOLIS BF ZSTACK - NOLIS BF ZSTACK]/Series 000 [SM]/",
+      "retrieval_date": "2026-12-17",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/3DHISTECH-ZSTACK-crop.LICENSE",
+      "tarball_asset": "dicom.tar"
+    },
+    {
+      "path": "fixtures/dicom/3DHISTECH-ZSTACK-crop/2.25.292914586130198020065504067066829549281.dcm",
+      "size": 547420,
+      "sha256": "c1a64838edd73b6f0db660aea11e43ad2257ab7e40bb865947df1b6ad1f6d766",
+      "source_url": "ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG26/WG26Connectathon2025_SP/images/25SP_3DHISTECH^NOLIS_BF_ZSTACK [95369d6b1530df5c]/20250326 140000 [NOLIS BF ZSTACK - NOLIS BF ZSTACK]/Series 000 [SM]/",
+      "retrieval_date": "2026-12-17",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/3DHISTECH-ZSTACK-crop.LICENSE",
+      "tarball_asset": "dicom.tar"
+    },
+    {
+      "path": "fixtures/dicom/3DHISTECH-ZSTACK-crop/2.25.335195536896782883918867567397218697247.dcm",
+      "size": 181812,
+      "sha256": "df4c5300e836664c544ca1a623d35af83dfc22fbd1642b7c70bbfa7d863d8b2b",
+      "source_url": "ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG26/WG26Connectathon2025_SP/images/25SP_3DHISTECH^NOLIS_BF_ZSTACK [95369d6b1530df5c]/20250326 140000 [NOLIS BF ZSTACK - NOLIS BF ZSTACK]/Series 000 [SM]/",
+      "retrieval_date": "2026-12-17",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/3DHISTECH-ZSTACK-crop.LICENSE",
+      "tarball_asset": "dicom.tar"
+    },
+    {
+      "path": "fixtures/dicom/3DHISTECH-ZSTACK-crop/2.25.338669685567914953000372910074396474195.dcm",
+      "size": 92690,
+      "sha256": "e46bc838071a7a4fc4f7cd1d850fa309b432ab25f32786e5c5a34cf39dd7fc27",
+      "source_url": "ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG26/WG26Connectathon2025_SP/images/25SP_3DHISTECH^NOLIS_BF_ZSTACK [95369d6b1530df5c]/20250326 140000 [NOLIS BF ZSTACK - NOLIS BF ZSTACK]/Series 000 [SM]/",
+      "retrieval_date": "2026-12-17",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/3DHISTECH-ZSTACK-crop.LICENSE",
+      "tarball_asset": "dicom.tar"
+    },
+    {
+      "path": "fixtures/dicom/3DHISTECH-ZSTACK-crop/2.25.338912397125832299066677489842690103919.dcm",
+      "size": 2004048,
+      "sha256": "109f6888bef52b36f0ffcd44d86eee3fa82c6fea437ae7c1f896095193185fe4",
+      "source_url": "ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG26/WG26Connectathon2025_SP/images/25SP_3DHISTECH^NOLIS_BF_ZSTACK [95369d6b1530df5c]/20250326 140000 [NOLIS BF ZSTACK - NOLIS BF ZSTACK]/Series 000 [SM]/",
+      "retrieval_date": "2026-12-17",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/3DHISTECH-ZSTACK-crop.LICENSE",
+      "tarball_asset": "dicom.tar"
+    },
+    {
+      "path": "fixtures/dicom/3DHISTECH-ZSTACK-crop/2.25.58399322048360505914471086795596928993.dcm",
+      "size": 90482,
+      "sha256": "a1923929d4130a5e777d84a8c48cbf8fc9f87ecff3af98fb8165f4437b5bce3a",
+      "source_url": "ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG26/WG26Connectathon2025_SP/images/25SP_3DHISTECH^NOLIS_BF_ZSTACK [95369d6b1530df5c]/20250326 140000 [NOLIS BF ZSTACK - NOLIS BF ZSTACK]/Series 000 [SM]/",
+      "retrieval_date": "2026-12-17",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/3DHISTECH-ZSTACK-crop.LICENSE",
+      "tarball_asset": "dicom.tar"
+    },
+    {
+      "path": "fixtures/dicom/3DHISTECH-ZSTACK-crop/2.25.58469767728410248444453031015338786166.dcm",
+      "size": 3289900,
+      "sha256": "d1b3c07bc46ed7e234911d288f03e785e2cb12a019be31c369aa59ce58c7c7a6",
+      "source_url": "ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG26/WG26Connectathon2025_SP/images/25SP_3DHISTECH^NOLIS_BF_ZSTACK [95369d6b1530df5c]/20250326 140000 [NOLIS BF ZSTACK - NOLIS BF ZSTACK]/Series 000 [SM]/",
+      "retrieval_date": "2026-12-17",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/3DHISTECH-ZSTACK-crop.LICENSE",
+      "tarball_asset": "dicom.tar"
+    },
+    {
+      "path": "fixtures/dicom/3DHISTECH-ZSTACK-crop/2.25.70846439411303233377623079354423601444.dcm",
+      "size": 10681296,
+      "sha256": "091d76a6b31f2d25f1b71bd18fbfe9c3ced73ca4aed86b1bc89e95a15fea9d32",
+      "source_url": "ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG26/WG26Connectathon2025_SP/images/25SP_3DHISTECH^NOLIS_BF_ZSTACK [95369d6b1530df5c]/20250326 140000 [NOLIS BF ZSTACK - NOLIS BF ZSTACK]/Series 000 [SM]/",
+      "retrieval_date": "2026-12-17",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/3DHISTECH-ZSTACK-crop.LICENSE",
+      "tarball_asset": "dicom.tar"
+    },
+    {
+      "path": "fixtures/dicom/3DHISTECH-ZSTACK-crop/2.25.71188140985938825945892239579342769394.dcm",
+      "size": 175578,
+      "sha256": "04afe91192d8095e1bf8d890f527ebc83d60d04068cb18cb95a12a6b3053d686",
+      "source_url": "ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG26/WG26Connectathon2025_SP/images/25SP_3DHISTECH^NOLIS_BF_ZSTACK [95369d6b1530df5c]/20250326 140000 [NOLIS BF ZSTACK - NOLIS BF ZSTACK]/Series 000 [SM]/",
+      "retrieval_date": "2026-12-17",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/dicom/3DHISTECH-ZSTACK-crop.LICENSE",
       "tarball_asset": "dicom.tar"
     },
     {

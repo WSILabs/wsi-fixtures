@@ -1,0 +1,41 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+You are free to:
+  - Share — copy and redistribute the material in any medium or format
+  - Adapt — remix, transform, and build upon the material for any purpose,
+    even commercially.
+
+Under the following terms:
+  - Attribution — You must give appropriate credit, provide a link to the
+    license, and indicate if changes were made. You may do so in any reasonable
+    manner, but not in any way that suggests the licensor endorses you or your
+    use.
+
+Required attribution:
+  "25SP_3DHISTECH^NOLIS_BF_ZSTACK", DICOM WG-26 (Pathology) 2025
+  Connectathon shared-pathology dataset (a 3DHISTECH Pannoramic MIDI
+  brightfield Z-stack), published by NEMA under CC BY 4.0.
+  Source: ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG26/WG26Connectathon2025_SP/images/25SP_3DHISTECH^NOLIS_BF_ZSTACK [95369d6b1530df5c]/
+  Changes: this is a crop of one of the dataset's series
+  (2.25.91079874586216225907992461759926770079). The same 8192 x 4096 px
+  region (level 0 origin x=0, y=16384) was cut from every focal plane of
+  every level of its Z-stack and extended-depth-of-field images. Levels
+  0-4 keep the source's JPEG frames byte for byte; levels 5-9 were
+  re-encoded (lossy). The label, overview and thumbnail keep their pixels.
+  Attributes change only where the crop requires (sizes, frame counts,
+  imaged volume, origin, concatenation offset) and in the instance,
+  series, concatenation and dimension organization UIDs, which are new.
+  See 3DHISTECH-ZSTACK-crop.PROVENANCE.
+
+No additional restrictions — You may not apply legal terms or technological
+measures that legally restrict others from doing anything the license permits.
+
+The licensed material is provided as-is, without warranties; see Section 5
+(Disclaimer of Warranties and Limitation of Liability) of the legal code.
+
+For the full legal code, see:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+License: the dataset directory
+ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG26/WG26Connectathon2025_SP/
+carries LICENSE-CC-BY-4.0, the CC BY 4.0 legal code.
