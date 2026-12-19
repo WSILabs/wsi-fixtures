@@ -1,0 +1,64 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+You are free to:
+  - Share — copy and redistribute the material in any medium or format
+  - Adapt — remix, transform, and build upon the material for any purpose,
+    even commercially.
+
+Under the following terms:
+  - Attribution — You must give appropriate credit, provide a link to the
+    license, and indicate if changes were made. You may do so in any reasonable
+    manner, but not in any way that suggests the licensor endorses you or your
+    use.
+
+Required attribution:
+  "HandEcompressed_Scan1.qptiff", sample PerkinElmer Vectra QPTIFF file
+  (c) PerkinElmer (http://www.perkinelmer.com), from the OME sample image
+  data; licensed under CC BY 4.0.
+  Source: https://downloads.openmicroscopy.org/images/Vectra-QPTIFF/perkinelmer/PKI_scans/HandEcompressed_Scan1.qptiff
+  Changes: this file is a crop. The same 3840 x 3520 px region (level 0
+  origin x=16384, y=4096) was cut from every pyramid level: levels 0-3 keep
+  the source's JPEG tiles byte for byte; level 4 was re-encoded (JPEG,
+  quality 75; 4 of its 220 rows differ slightly from the source); the
+  thumbnail, overview and label are copied unchanged. Every TIFF tag is the
+  source's except the image size and the data locations. See
+  HandEcompressed_crop.qptiff.PROVENANCE.
+
+No additional restrictions — You may not apply legal terms or technological
+measures that legally restrict others from doing anything the license permits.
+
+The licensed material is provided as-is, without warranties; see Section 5
+(Disclaimer of Warranties and Limitation of Liability) of the legal code.
+
+For the full legal code, see:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+License confirmed 2026-12-19 from the source directory
+https://downloads.openmicroscopy.org/images/Vectra-QPTIFF/perkinelmer/
+(its COPYING file is the CC BY 4.0 legal code). Its readme.txt, verbatim:
+
+  PKI_fields:
+
+  This directory contains sample unmixed component imagery that has been processed by inForm.
+
+  * LuCa-7color_[13860,52919]_1x1component_data.tif: 8 component layers, strip format
+  * LuCa-7color_[17572,52919]_3x3component_data.tif: 8 component layers, tile format
+  * HnE_3_1x1component_data.tif : 2 component layers, strip format
+  * HandEcompressed_[11004,54205]_2x2component_data.tif: 2 component layers, tile format
+
+  PKI_scans:
+
+  This directory contains sample scans in the QPTIFF image format.
+
+  * LuCa-7color_Scan1.qptiff: 5 layers
+  * HandEuncompressed_Scan1.qptiff: RGB, LZW compression
+  * HandEcompressed_Scan1.qptiff: RGB, JPG compression
+
+  -----
+  Sample PerkinElmer Vectra QPTIFF files (c) PerkinElmer (http://www.perkinelmer.com)
+
+  These files are licensed under a
+  Creative Commons Attribution 4.0 International License.
+
+  You should have received a copy of the license along with this
+  work. If not, see <http://creativecommons.org/licenses/by/4.0/>.

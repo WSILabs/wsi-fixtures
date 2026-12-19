@@ -1,5 +1,5 @@
 {
-  "version": "v16",
+  "version": "v17",
   "fixtures": [
     {
       "path": "fixtures/svs/CMU-1-Small-Region.svs",
@@ -2460,6 +2460,26 @@
       "license_spdx": "CC-BY-4.0",
       "license_file": "fixtures/dicom/IDC-HTAN-TNP-SARDANA.LICENSE",
       "tarball_asset": "dicom-idc.tar"
+    },
+    {
+      "path": "fixtures/qptiff/HandEcompressed_crop.qptiff",
+      "size": 35668397,
+      "sha256": "9ef3015d9ddbb0e6d466668e7db5ac85e88854043c8b9ac7b502d0eec5b948a8",
+      "source_url": "https://downloads.openmicroscopy.org/images/Vectra-QPTIFF/perkinelmer/PKI_scans/HandEcompressed_Scan1.qptiff",
+      "retrieval_date": "2026-12-19",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/qptiff/HandEcompressed_crop.qptiff.LICENSE",
+      "tarball_asset": "qptiff.tar"
+    },
+    {
+      "path": "fixtures/qptiff/LuCa-7color_crop.qptiff",
+      "size": 51994683,
+      "sha256": "7c2bd0b5201d4f1045affc36effff30bd395b3fd7f8525b3a19a9b1253df468b",
+      "source_url": "https://downloads.openmicroscopy.org/images/Vectra-QPTIFF/perkinelmer/PKI_scans/LuCa-7color_Scan1.qptiff",
+      "retrieval_date": "2026-12-19",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/qptiff/LuCa-7color_crop.qptiff.LICENSE",
+      "tarball_asset": "qptiff.tar"
     }
   ]
 }

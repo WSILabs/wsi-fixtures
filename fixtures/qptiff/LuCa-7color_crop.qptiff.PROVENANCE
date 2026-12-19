@@ -1,0 +1,84 @@
+source_url: https://downloads.openmicroscopy.org/images/Vectra-QPTIFF/perkinelmer/PKI_scans/LuCa-7color_Scan1.qptiff
+source_readme: https://downloads.openmicroscopy.org/images/Vectra-QPTIFF/perkinelmer/readme.txt
+source_file: LuCa-7color_Scan1.qptiff
+source_size_bytes: 2090277544 (matches the server's Content-Length; server Last-Modified 2017-10-25 20:48:36 GMT)
+source_sha256: 0a0558670a479d826f13e467fd7e50cb6d691c9b4009d86bf579d1a0f3c526dc
+retrieval_date: 2026-12-19
+derivation_date: 2026-12-19
+format: PerkinElmer Vectra QPTIFF (BigTIFF, little-endian; fluorescence, 5 bands x 8-bit; 33 IFDs: 5 band images of level 0, thumbnail, 5 bands of each of levels 1-4 in 512x512 LZW tiles and of level 5 in 16-row LZW strips, overview, label; Software "PerkinElmer-QPI")
+crop_level0: x=2592 y=6432 width=2528 height=2656 (the rectangle of fixtures/ome-tiff/LuCa-7color_crop.ome.tiff; level k = level 0 / 2^k on whole pixels; level 5: x=81 y=201 width=79 height=83)
+size_bytes: 51994683
+sha256: 7c2bd0b5201d4f1045affc36effff30bd395b3fd7f8525b3a19a9b1253df468b
+license_spdx: CC-BY-4.0
+license_file: LuCa-7color_crop.qptiff.LICENSE
+tools: Python 3.14.0, tifffile 2026.12.12, imagecodecs 2026.11.11 (libtiff 4.7.2), numpy 2.5.5
+script: scripts/make_qptiff_crops.py (python scripts/make_qptiff_crops.py luca LuCa-7color_Scan1.qptiff fixtures/qptiff/LuCa-7color_crop.qptiff --ome fixtures/ome-tiff/LuCa-7color_crop.ome.tiff; its defaults are the crop above; --ome defaults to ../ome-tiff/LuCa-7color_crop.ome.tiff beside the output's directory, and the comparison is skipped when that file is absent; output is byte-for-byte reproducible and does not depend on the output file name)
+attribution_required: |
+  "LuCa-7color_Scan1.qptiff", sample PerkinElmer Vectra QPTIFF file
+  (c) PerkinElmer, from the OME sample image data
+  (https://downloads.openmicroscopy.org/images/Vectra-QPTIFF/perkinelmer/);
+  CC BY 4.0. Cropped (see above).
+citation: |
+  Crop of the OME sample LuCa-7color_Scan1.qptiff: a fluorescence
+  whole-slide scan by a PerkinElmer Vectra Polaris (AcquisitionSoftware
+  "VectraPolaris 1.0", camera C11440-50U-53, Objective "10x"; 0.4980 um/px
+  in XResolution; DateTime 2017-10-05) with 5 bands, one 8-bit image per
+  band, named and colored by each IFD's ImageDescription: DAPI 0,0,255,
+  FITC 0,255,0, CY3 255,255,0, Texas Red 255,128,0, CY5 255,0,0. The
+  source is 2.09 GB (24960 x 34560 at level 0, 6 levels).
+
+  The crop keeps the source's structure so a reader takes the same code
+  paths: BigTIFF; the source's 33 IFDs in the source's order (bands 0-4 of
+  level 0, thumbnail, bands 0-4 of levels 1-4 and of level 5, overview,
+  label), each with the source's 22 or 23 tag entries in the source's
+  order, with the source's types, counts and values: Software
+  "PerkinElmer-QPI"; the ImageDescription XML byte for byte on every IFD
+  (30.9 KB with the ScanProfile on IFD 0; per band Name, Color and
+  ExposureTime); DateTime; NewSubfileType (LONG, 1 on reduced levels, else
+  0); Compression LZW, no Predictor; Photometric MinIsBlack on the bands,
+  RGB on the associated images; PlanarConfiguration 1; BitsPerSample and
+  SampleFormat; XResolution/YResolution (numerator 2^32 - 1) with
+  ResolutionUnit cm; XPosition/YPosition; SMin/SMaxSampleValue (BYTE);
+  TileWidth/TileLength 512; RowsPerStrip 16; offsets and byte counts as
+  LONG8. Only ImageWidth/ImageLength and the offset and byte count tables
+  change, so XPosition/YPosition and SMin/SMaxSampleValue describe the
+  source image, not the crop. As in the source, all IFDs sit at the head of
+  the file, each followed by its out-of-line values in the source's order,
+  word-aligned (the source pads with 0x61, the crop with 0x00); the image
+  data follows, directory by directory, tiles and strips in row-major order
+  (the source interleaves its levels' data; within a level it is row-major
+  too).
+
+  Re-encoded: every band of every level, with imagecodecs' lzw_encode (no
+  predictor) from the decoded source pixels. Levels 0-4 as 512x512 tiles
+  (the crop is not on the source's tile grid, so tiles are cut anew; none
+  of the crop's sizes is a multiple of 512, so every tiled level has
+  partial edge tiles, padded with zeros), level 5 as 16-row strips (6, the
+  last 3 rows). Compressed bytes differ from the source; decoded pixels
+  are identical. Copied byte for byte: the thumbnail (195x270), overview
+  (2090x4036) and label (522x450), RGB LZW strips of 16 rows; they show
+  the whole slide.
+
+  Same pixels as the OME-TIFF crop: fixtures/ome-tiff/LuCa-7color_crop.ome.tiff
+  (sha256 b55cd6cb18a9f61924027438517a9185f36888a3fff622303e41c25727d31070)
+  is Bio-Formats 6.0.0-rc1's OME-TIFF of this scan cut at the same
+  rectangle, chosen there (see its PROVENANCE). The script compared the two
+  band for band and level for level: all 30 planes (5 bands x levels 0-5)
+  identical; the OME-TIFF's thumbnail, Overview and Label also equal this
+  crop's. A reader must therefore produce the same planes from either file.
+
+  Verified by the script: every IFD's tag entries as the source's (order,
+  types, counts and values, sizes and data locations aside; also through
+  tifffile's parser); every band of every level pixel-identical to the
+  source region (source tiles and strips LZW-decoded directly with
+  imagecodecs, the crop read with tifffile); the associated images'
+  strips byte-identical; tifffile reads the crop as a QPI file with the
+  source's series (Baseline 5 x 2656 x 2528 with 6 levels down to
+  5 x 83 x 79; Thumbnail, Macro, Label); libtiff 4.7.2 decodes every IFD as
+  tifffile does.
+
+  Size: 51.99 MB in all: 26.35 MB level 0, 9.79 MB levels 1-5, 15.09 MB
+  overview, 0.59 MB label, 0.09 MB thumbnail, 0.09 MB of IFDs, tables and
+  XML.
+
+  For WSILabs/wsireader #13 (QPTIFF reader).
