@@ -16,6 +16,7 @@ fixtures/**/*.scn
 fixtures/**/*.szi
 fixtures/**/*.iris
 fixtures/**/*.ome.tiff
+fixtures/**/*.qptiff
 fixtures/**/*.dcm
 fixtures/**/*.zip
 

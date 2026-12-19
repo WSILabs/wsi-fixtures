@@ -1,0 +1,96 @@
+source_url: https://downloads.openmicroscopy.org/images/Vectra-QPTIFF/perkinelmer/PKI_scans/HandEcompressed_Scan1.qptiff
+source_readme: https://downloads.openmicroscopy.org/images/Vectra-QPTIFF/perkinelmer/readme.txt
+source_file: HandEcompressed_Scan1.qptiff
+source_size_bytes: 421825729 (matches the server's Content-Length; server Last-Modified 2017-10-25 20:49:00 GMT)
+source_sha256: e2f5fae28409da7ca208ac0d53af988696313df67c3b0b6d6e0ac3ce7dfbe0d9
+retrieval_date: 2026-12-19
+derivation_date: 2026-12-19
+format: PerkinElmer Vectra QPTIFF (classic TIFF, little-endian; brightfield RGB; 8 IFDs: level 0, thumbnail, levels 1-3 in 512x512 JPEG tiles, level 4 in 16-row JPEG strips, overview, label; Software "PerkinElmer-QPI")
+crop_level0: x=16384 y=4096 width=3840 height=3520 (level k = level 0 / 2^k on whole pixels: level 1 x=8192 y=2048 1920x1760, level 2 x=4096 y=1024 960x880, level 3 x=2048 y=512 480x440, level 4 x=1024 y=256 240x220)
+size_bytes: 35668397
+sha256: 9ef3015d9ddbb0e6d466668e7db5ac85e88854043c8b9ac7b502d0eec5b948a8
+license_spdx: CC-BY-4.0
+license_file: HandEcompressed_crop.qptiff.LICENSE
+tools: Python 3.14.0, tifffile 2026.12.12, imagecodecs 2026.11.11 (libjpeg-turbo 3.2.1, libtiff 4.7.2), numpy 2.5.5
+script: scripts/make_qptiff_crops.py (python scripts/make_qptiff_crops.py hande HandEcompressed_Scan1.qptiff fixtures/qptiff/HandEcompressed_crop.qptiff; its defaults are the crop above, and --rank prints the window ranking below; output is byte-for-byte reproducible and does not depend on the output file name)
+attribution_required: |
+  "HandEcompressed_Scan1.qptiff", sample PerkinElmer Vectra QPTIFF file
+  (c) PerkinElmer, from the OME sample image data
+  (https://downloads.openmicroscopy.org/images/Vectra-QPTIFF/perkinelmer/);
+  CC BY 4.0. Cropped (see above).
+citation: |
+  Crop of the OME sample HandEcompressed_Scan1.qptiff: a brightfield H&E
+  whole-slide scan by a PerkinElmer Vectra Polaris (AcquisitionSoftware
+  "VectraPolaris 1.0", camera C11440-50U-53, Objective "20x"; 0.4989 um/px
+  in XResolution, 0.5 um nominal in the ScanProfile; DateTime 2017-10-25).
+  The source is 422 MB (30720 x 26640 at level 0, 5 levels).
+
+  The crop keeps the source's structure so a reader takes the same code
+  paths: classic little-endian TIFF; the source's 8 IFDs in the source's
+  order (level 0, thumbnail, levels 1-3, level 4, overview, label), each
+  with the source's 22 or 23 tag entries in the source's order, with the
+  source's types, counts and values: Software "PerkinElmer-QPI"; the
+  ImageDescription XML byte for byte on every IFD (10.5 KB with the
+  ScanProfile on IFD 0); DateTime; NewSubfileType (LONG, 1 on reduced
+  levels, else 0); Compression (JPEG on the pyramid, LZW on the associated
+  images); Photometric RGB; PlanarConfiguration 1; BitsPerSample and
+  SampleFormat (SHORT x 3); XResolution/YResolution (numerator 2^32 - 1)
+  with ResolutionUnit cm; XPosition/YPosition; SMin/SMaxSampleValue (BYTE
+  x 3); TileWidth/TileLength 512; RowsPerStrip 16; offsets and byte counts
+  as LONG. Only ImageWidth/ImageLength and the offset and byte count
+  tables change, so XPosition/YPosition and SMin/SMaxSampleValue describe
+  the source image, not the crop. As in the source, all IFDs sit at the
+  head of the file, each followed by its out-of-line values in the
+  source's order, word-aligned (the source pads with 0x61, the crop with
+  0x00); the image data follows, directory by directory, tiles and strips
+  in row-major order (the source interleaves its levels' data; within a
+  level it is row-major too).
+
+  Byte-identical to the source: the JPEG tiles of levels 0-3 (56, 16, 4 and
+  1 tiles), RGB-encoded JPEGs with component IDs R,G,B, 1x1 sampling, no
+  APP14 marker and no JPEGTables, each tile a complete JPEG with its own
+  quantization table and optimized Huffman tables. The crop's origin is a
+  multiple of 4096, so it sits on the 512-px tile grid of levels 0-3; its
+  size is not a multiple of 512, so every tiled level has partial edge
+  tiles (level 3 is one), copied whole: they carry source pixels beyond
+  the crop as TIFF tile padding. The thumbnail (480x416), overview
+  (2084x4024) and label (521x449), LZW strips of 16 rows, are copied byte
+  for byte; they show the whole slide.
+
+  Re-encoded: level 4, which the source stores as 16-row JPEG strips 1920
+  px wide that cannot be cut. The script decodes the source region
+  (240x220) and encodes it as 14 strips of 16 rows (the last one 12) with
+  imagecodecs' jpeg8_encode (libjpeg-turbo 3.2.1): quality 75 (the
+  ScanProfile's JPEGQuality), RGB in and out (no YCbCr conversion),
+  optimized Huffman tables. The encoder writes
+  SOI APP14 DQT SOF0 DHT DHT SOS ... EOI, where the APP14 is the Adobe
+  marker (transform 0) libjpeg adds to RGB JPEGs. The source's JPEGs have
+  none, so the script removes it: each strip is SOI DQT SOF0 (240x16,
+  components R,G,B, 1x1) DHT DHT SOS ... EOI, the source strips' marker
+  sequence, with the source's quantization table (the script checks every
+  strip). Rows 0-215 of level 4 decode identical to the source; rows
+  216-219, the last strip's partial 8-row block, which the encoder pads by
+  repeating row 219 where the source's block held source rows 220-223,
+  differ by up to 23 (mean 3.78 in those rows). Over the level: max
+  difference 23, mean 0.0687, 1.597% of samples differ.
+
+  Crop chosen on level 4 among the 3840x3520 windows whose origin is a
+  multiple of 4096, as the one with the most tissue, a pixel counting as
+  tissue when its darkest channel is below 200 (the glass background's
+  darkest channel is 236-240): 0.9998 of the window (next: x=4096 y=12288
+  at 0.9974, x=8192 y=8192 at 0.9969), dense hematoxylin-stained tissue.
+
+  Verified by the script: every IFD's tag entries as the source's (order,
+  types, counts and values, sizes and data locations aside; also through
+  tifffile's parser); the copied tiles and strips byte-identical; levels
+  0-3 pixel-identical to the source region (source tiles decoded directly
+  with imagecodecs, the crop read with tifffile); thumbnail, overview and
+  label identical; tifffile reads the crop as a QPI file with the source's
+  series (Baseline with 5 levels, 3520x3840 down to 220x240; Thumbnail,
+  Macro, Label); libtiff 4.7.2 decodes every IFD as tifffile does.
+
+  Size: 35.67 MB in all: 11.07 MB level 0, 4.95 MB levels 1-3, 0.03 MB
+  level 4, 18.54 MB overview, 0.59 MB label, 0.47 MB thumbnail, 0.02 MB of
+  IFDs, tables and XML.
+
+  For WSILabs/wsireader #13 (QPTIFF reader).
