@@ -1,5 +1,5 @@
 {
-  "version": "v17",
+  "version": "v18",
   "fixtures": [
     {
       "path": "fixtures/svs/CMU-1-Small-Region.svs",
@@ -1789,6 +1789,16 @@
       "retrieval_date": "2026-04-29",
       "license_spdx": "CC-BY-4.0",
       "license_file": "fixtures/ome-tiff/retina_large_crop.ome.tiff.LICENSE",
+      "tarball_asset": "ome-tiff.tar"
+    },
+    {
+      "path": "fixtures/ome-tiff/3DHISTECH-ZSTACK-crop.ome.tiff",
+      "size": 25487024,
+      "sha256": "ff08d2f25a0e6ff0246d94d88e855c5396e73bc370d0acec8b50ccc8066f27d8",
+      "source_url": "ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG26/WG26Connectathon2025_SP/images/25SP_3DHISTECH^NOLIS_BF_ZSTACK [95369d6b1530df5c]/20250326 140000 [NOLIS BF ZSTACK - NOLIS BF ZSTACK]/Series 000 [SM]/",
+      "retrieval_date": "2026-12-17",
+      "license_spdx": "CC-BY-4.0",
+      "license_file": "fixtures/ome-tiff/3DHISTECH-ZSTACK-crop.ome.tiff.LICENSE",
       "tarball_asset": "ome-tiff.tar"
     },
     {

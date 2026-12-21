@@ -1,0 +1,51 @@
+source: fixtures/dicom/3DHISTECH-ZSTACK-crop (this corpus, v16; per-file SHA-256 in manifest.json, all 24 instances checked before conversion)
+source_url: ftp://medical.nema.org/MEDICAL/Dicom/DataSets/WG26/WG26Connectathon2025_SP/images/25SP_3DHISTECH^NOLIS_BF_ZSTACK [95369d6b1530df5c]/20250326 140000 [NOLIS BF ZSTACK - NOLIS BF ZSTACK]/Series 000 [SM]/
+retrieval_date: 2026-12-17 (the DICOM source's)
+derivation_date: 2026-12-20
+format: OME-TIFF (classic little-endian TIFF, Bio-Formats layout), brightfield Z-stack. Image 0 "VOLUME": 5 focal planes, SizeC 3 with one Channel SamplesPerPixel 3, DimensionOrder XYCZT, one top-level IFD per focal plane (one TiffData FirstZ/IFD each) with 9 SubIFD levels, 8192 x 4096 down to 16 x 8 at 0.191 um/px (PhysicalSizeX/Y in mm). Then Image 1 "OVERVIEW" (2000 x 5585), Image 2 "LABEL" (1577 x 1250), Image 3 "VOLUME" (the extended-depth-of-field image: one plane, the same 10 levels) and Image 4 "THUMBNAIL" (2024 x 896). Every IFD is JPEG, PhotometricInterpretation YCbCr, tiled (1024 x 1024; levels below 1024 px one tile of the level's size), without JPEGTables; the associated images are tiled too.
+size_bytes: 25487024
+sha256: ff08d2f25a0e6ff0246d94d88e855c5396e73bc370d0acec8b50ccc8066f27d8
+license_spdx: CC-BY-4.0
+license_file: 3DHISTECH-ZSTACK-crop.ome.tiff.LICENSE
+tools: Bio-Formats 9.0.0 command-line tools (bftools.zip, SHA-256 a4341264d958c3255a538bde5e670e2c75ceda1c43da972adbce9cf3eccd1f7a, from https://downloads.openmicroscopy.org/bio-formats/9.0.0/artifacts/), OpenJDK 25.0.5.1
+script: scripts/make_dicom_zstack_ome.sh (BFTOOLS=... scripts/make_dicom_zstack_ome.sh fixtures/dicom/3DHISTECH-ZSTACK-crop fixtures/ome-tiff). It runs:
+  bfconvert -noflat -precompressed -compression JPEG -tilex 1024 -tiley 1024 <first .dcm of the series> 3DHISTECH-ZSTACK-crop.ome.tiff
+  then reads the OME-XML with tiffcomment, adds PhysicalSizeZ="0.001" PhysicalSizeZUnit="mm" to Image 0's Pixels, and writes it back with tiffcomment -set.
+  The output is not byte-for-byte reproducible: Bio-Formats writes a random OME UUID. Every tile and decoded pixel is (checked across three runs).
+attribution_required: |
+  "25SP_3DHISTECH^NOLIS_BF_ZSTACK", DICOM WG-26 (Pathology) 2025
+  Connectathon shared-pathology dataset, published by NEMA under CC BY 4.0.
+  Cropped, then converted to OME-TIFF by Bio-Formats (see above).
+citation: |
+  Bio-Formats' OME-TIFF of the DICOM Z-stack crop
+  fixtures/dicom/3DHISTECH-ZSTACK-crop: a brightfield H&E section scanned
+  by a 3DHISTECH Pannoramic MIDI at 5 focal planes 1 um apart, with its
+  extended-depth-of-field (EDF) image, 8192 x 4096 at level 0. A
+  third-party writer's brightfield Z-stack OME-TIFF: one RGB directory per
+  focal plane, the layout wsitools also writes.
+
+  What Bio-Formats does with it, as measured:
+  - Levels 0-2 are the DICOM frames copied verbatim (-precompressed), each
+    followed by 8 bytes after its EOI: the header of the next DICOM item
+    (FFFE,E000 and a length). JPEG decoders ignore them. Levels 3-9, where
+    a level is smaller than one 1024-px tile, and the associated images
+    were decoded and re-encoded.
+  - Z order is the DICOM frame order: OME Z z holds DICOM focal plane z
+    (every level-0 tile matches by its bytes, at its position), the first
+    nearest the glass.
+  - It writes no PhysicalSizeZ, and no Plane PositionZ. The spacing
+    survives only in the OriginalMetadata annotation, as keys prefixed by
+    series name, where the Z-stack's and the EDF image's (both "VOLUME")
+    overwrite each other: they say Extended Depth of Field YES and Total
+    Pixel Matrix Focal Planes 1. PhysicalSizeZ was therefore added from
+    the source's Spacing Between Slices (0.001 mm); nothing else was
+    changed. Bio-Formats reads the result (SizeZ 5, PhysicalSizeZ 0.001
+    mm) and its OME-XML validates against the 2016-06 schema.
+  - OME has no EDF flag; the EDF image is a second "VOLUME" Image.
+  - The thumbnail is mostly black: the source thumbnail's Total Pixel
+    Matrix says 2024 x 896 for an 896 x 2024 frame (see the DICOM crop's
+    PROVENANCE), and Bio-Formats fills only the frame's top 896 x 896 of
+    a 2024 x 896 image.
+
+  For WSILabs/wsireader #122 (OME-TIFF RGB focal planes): wsireader's
+  tests pin every raw tile and decoded level against tifffile 2026.12.12.
