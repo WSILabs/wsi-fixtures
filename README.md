@@ -41,12 +41,13 @@ contributed under CC-BY-4.0 (see `manifest.json` for the authoritative list):
 | `fixtures/ome-tiff/LuCa-7color_crop.ome.tiff` | 50.70 MB | OME-TIFF multichannel fluorescence (5 channels × 6 levels, 8-bit, LZW; crop of an OME sample, Bio-Formats layout) | CC-BY-4.0 |
 | `fixtures/ome-tiff/XT375_crop.ome.tif` | 61.16 MB | OME-TIFF multiplex fluorescence (22 channels × 4 levels, 16-bit, Deflate, 1024×1024 tiles; crop of a Zenodo dataset, palom layout) | CC-BY-4.0 |
 | `fixtures/ome-tiff/retina_large_crop.ome.tiff` | 13.03 MB | OME-TIFF confocal Z-stack (2 channels × 64 focal planes × 3 levels, plus a 2 × 32 second image; 8-bit palette planes, Deflate strips; crop of an OME sample, Bio-Formats layout) | CC-BY-4.0 |
+| `fixtures/ome-tiff/3DHISTECH-ZSTACK-crop.ome.tiff` | 24.31 MB | OME-TIFF brightfield Z-stack (5 RGB focal planes 1 µm apart × 10 levels from 8192×4096, plus the extended-depth-of-field image as a second image; JPEG tiles, associated images tiled; Bio-Formats 9.0.0's conversion of `3DHISTECH-ZSTACK-crop`, with `PhysicalSizeZ` added) | CC-BY-4.0 |
 | `fixtures/qptiff/HandEcompressed_crop.qptiff` | 34.02 MB | PerkinElmer Vectra QPTIFF brightfield (RGB, 5 levels from 3840×3520; levels 0-3 the source's RGB-encoded JPEG tiles byte for byte, level 4 re-encoded in 16-row JPEG strips; thumbnail, overview, label; crop of an OME sample) | CC-BY-4.0 |
 | `fixtures/qptiff/LuCa-7color_crop.qptiff` | 49.59 MB | PerkinElmer Vectra QPTIFF fluorescence (BigTIFF, 5 bands × 6 levels, 8-bit, LZW tiles and a 16-row strip level; thumbnail, overview, label; crop of an OME sample, same pixels as `LuCa-7color_crop.ome.tiff`) | CC-BY-4.0 |
 
 Each fixture has a sibling `<name>.LICENSE` with the verbatim license
 deed and `<name>.PROVENANCE` recording source, SHA-256, and retrieval
-date. Most fixtures are CC0; the six `IDC-*` series (CC BY 3.0/4.0, attribution to IDC and the collection DOI in their `.LICENSE`), `LuCa-7color_crop.ome.tiff` (CC BY 4.0, attribution to the OME Consortium and PerkinElmer in its `.LICENSE`), `XT375_crop.ome.tif` (CC BY 4.0, attribution to the Zenodo dataset by Jia-Yun Chen and Sandro Santagata in its `.LICENSE`), `retina_large_crop.ome.tiff` (CC BY 4.0, attribution to the OME Consortium and Andor Bitplane in its `.LICENSE`), `3DHISTECH-ZSTACK-crop` (CC BY 4.0, attribution to the DICOM WG-26 2025 Connectathon dataset published by NEMA in its `.LICENSE`), `HandEcompressed_crop.qptiff` and `LuCa-7color_crop.qptiff` (CC BY 4.0, attribution to PerkinElmer and the OME sample data in their `.LICENSE`), `scan_621_grundium_dicom`, the four `590_crop_*`
+date. Most fixtures are CC0; the six `IDC-*` series (CC BY 3.0/4.0, attribution to IDC and the collection DOI in their `.LICENSE`), `LuCa-7color_crop.ome.tiff` (CC BY 4.0, attribution to the OME Consortium and PerkinElmer in its `.LICENSE`), `XT375_crop.ome.tif` (CC BY 4.0, attribution to the Zenodo dataset by Jia-Yun Chen and Sandro Santagata in its `.LICENSE`), `retina_large_crop.ome.tiff` (CC BY 4.0, attribution to the OME Consortium and Andor Bitplane in its `.LICENSE`), `3DHISTECH-ZSTACK-crop` and its OME-TIFF conversion `3DHISTECH-ZSTACK-crop.ome.tiff` (CC BY 4.0, attribution to the DICOM WG-26 2025 Connectathon dataset published by NEMA in their `.LICENSE`), `HandEcompressed_crop.qptiff` and `LuCa-7color_crop.qptiff` (CC BY 4.0, attribution to PerkinElmer and the OME sample data in their `.LICENSE`), `scan_621_grundium_dicom`, the four `590_crop_*`
 ImageScope-export crops, and `239551.svs` are original work contributed under
 CC-BY-4.0 and **require attribution** (see their `.LICENSE`).
 DICOM fixtures are directories of `.dcm` instances (the sidecars sit next to
@@ -56,19 +57,19 @@ same name beside it; the sidecars sit next to the `.mrxs` file.
 ## How CI consumers use this
 
 Each GitHub Release hosts per-format tarballs; releases are cumulative, so the
-latest tag holds the whole corpus. The current release is **`v17`**:
+latest tag holds the whole corpus. The current release is **`v18`**:
 - `svs.tar` (~63 MB)
 - `ndpi.tar` (~189 MB)
 - `philips-tiff.tar` (~278 MB)
 - `generic-tiff.tar` (~2 MB)
-- `ome-tiff.tar` (~128 MB): CMU-1-Small-Region, LuCa-7color_crop, XT375_crop, retina_large_crop (a Z-stack of 2 channels × 64 focal planes)
+- `ome-tiff.tar` (~153 MB): CMU-1-Small-Region, LuCa-7color_crop, XT375_crop, retina_large_crop (a Z-stack of 2 channels × 64 focal planes), 3DHISTECH-ZSTACK-crop (new in `v18`: a brightfield Z-stack of 5 RGB focal planes, Bio-Formats' conversion of the DICOM crop)
 - `bif.tar` (~217 MB)
 - `cog-wsi.tar` (~2 MB)
 - `dicom.tar` (~143 MB): 3DHISTECH-JP2K, 3DHISTECH-HTJ2K, Leica-4, 3DHISTECH-ZSTACK-crop (a Z-stack of 5 focal planes plus its extended-depth-of-field image)
 - `dicom-grundium.tar` (~340 MB): scan_621_grundium_dicom
 - `mrxs.tar` (~168 MB): CMU-1-Saved-1_2, CMU-1-Saved-1_16
 - `dicom-idc.tar` (~224 MB): IDC-TCGA-LUAD, IDC-TCGA-STAD, IDC-TCGA-HNSC, IDC-HTAN-OHSU, IDC-HTAN-WUSTL, IDC-HTAN-TNP-SARDANA
-- `qptiff.tar` (~84 MB): HandEcompressed_crop, LuCa-7color_crop (new in `v17`: PerkinElmer Vectra QPTIFF, brightfield and fluorescence)
+- `qptiff.tar` (~84 MB): HandEcompressed_crop, LuCa-7color_crop (PerkinElmer Vectra QPTIFF, brightfield and fluorescence)
 
 Each tarball preserves the in-repo directory structure: `tar xf
 svs.tar` extracts to `svs/CMU-1-Small-Region.svs`. Consumers should pull only
