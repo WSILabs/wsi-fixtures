@@ -1,0 +1,20 @@
+source: CMU-1.svs (openslide-testdata, Aperio; 177552579 bytes, SHA-256 00a3d54482cd707abf254fe69dccc8d06b8ff757a1663f1290c23418c480eb30)
+source_url: https://openslide.cs.cmu.edu/download/openslide-testdata/Aperio/CMU-1.svs
+retrieval_date: 2026-12-27
+derivation_date: 2026-12-27
+format: Aperio SVS, an Aperio ImageScope 12.4.7 Extract Image Region export (JPEG quality 70, 256 x 256 tiles; thumbnail, label and macro), classic TIFF, level 0 1000 x 1000
+size_bytes: 1053711
+sha256: a3d9fa5a2c9c3e46832dafd9801f7e9fd572c96fcbb73fc438af2316f8f1b7b6
+license_spdx: CC0-1.0
+license_file: cmu1_description_pipe_imagescope.svs.LICENSE
+tools: Aperio ImageScope 12.4.7 (Aperio Image Library v12.4.7), Extract Image Region: SVS, JPEG, Quality 70, Tile Size 256, size 100 %, ICC Profile Embed, Thumbnail, Label and Macro checked
+region: left 42945, top 5262, width 1000, height 1000 (in the source's level-0 pixels)
+description_typed: "before the pipe|Injected = yes"
+level0_image_description_to_first_pipe: "Aperio Image Library v12.4.7 \r\n46000x32914 [42945,5262 1000x1000] (256x256) JPEG/RGB Q=70;before the pipe;Aperio Image Library v10.0.51\r\n46920x33014 [0,100 46000x32914] (256x256) JPEG/RGB Q=30"
+script: scripts/imagescope_descriptions/ (README.md says how the files were made; check.go checks them)
+citation: |
+  Made for WSILabs/wsireader#172 (reading the descriptions ImageScope writes
+  into SVS files). ImageScope treats the box as description|properties: the
+  description is "before the pipe", and "Injected = yes" joins the |key =
+  value properties after the source's own, before the OriginalWidth,
+  OriginalHeight and ICC Profile keys ImageScope writes.
