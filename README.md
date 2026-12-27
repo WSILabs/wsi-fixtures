@@ -19,6 +19,15 @@ contributed under CC-BY-4.0 (see `manifest.json` for the authoritative list):
 | `fixtures/svs/590_crop_jpeg70_imagescope.svs` | 2.59 MB | Aperio SVS (JPEG q70 tiled) | CC-BY-4.0 |
 | `fixtures/svs/590_crop_lzw_imagescope.tif` | 8.80 MB | TIFF (LZW tiled, ImageScope export) | CC-BY-4.0 |
 | `fixtures/svs/590_crop_none_imagescope.tif` | 22.65 MB | TIFF (uncompressed tiled, ImageScope export) | CC-BY-4.0 |
+| `fixtures/svs/cmu1_description_1_imagescope.svs` | 2.12 MB | Aperio SVS (ImageScope 12.4.7 export of CMU-1 with a description; first of a three-export chain) | CC0-1.0 |
+| `fixtures/svs/cmu1_description_2_imagescope.svs` | 2.03 MB | Aperio SVS (ImageScope export of the first, description with a `;`) | CC0-1.0 |
+| `fixtures/svs/cmu1_description_3_imagescope.svs` | 1.76 MB | Aperio SVS (ImageScope export of the second: three descriptions in one chain) | CC0-1.0 |
+| `fixtures/svs/cmu1_description_empty_imagescope.svs` | 0.78 MB | Aperio SVS (ImageScope export of CMU-1, Description box empty) | CC0-1.0 |
+| `fixtures/svs/cmu1_description_chars_imagescope.svs` | 0.92 MB | Aperio SVS (ImageScope export of CMU-1, description outside ASCII, Windows-1252) | CC0-1.0 |
+| `fixtures/svs/cmu1_description_pipe_imagescope.svs` | 1.00 MB | Aperio SVS (ImageScope export of CMU-1, description with a `\|`) | CC0-1.0 |
+| `fixtures/svs/616_description_imagescope.svs` | 1.05 MB | Aperio SVS (ImageScope export of a Grundium Ocus scan with a description) | CC-BY-4.0 |
+| `fixtures/svs/cmu1_description_wsitools.svs` | 1.72 MB | Aperio SVS (wsitools 0.48.0 crop of CMU-1 with `--description`) | CC0-1.0 |
+| `fixtures/svs/cmu1_description_1_then_wsitools.svs` | 1.49 MB | Aperio SVS (wsitools 0.48.0 crop of the first ImageScope export, with `--description`) | CC0-1.0 |
 | `fixtures/ndpi/CMU-1.ndpi` | 188.86 MB | Hamamatsu NDPI | CC0-1.0 |
 | `fixtures/philips-tiff/Philips-4.tiff` | 277.51 MB | Philips TIFF | CC0-1.0 |
 | `fixtures/generic-tiff/CMU-1-Small-Region.stripped.tiff` | 1.85 MB | Generic TIFF (stripped, derived) | CC0-1.0 |
@@ -48,8 +57,10 @@ contributed under CC-BY-4.0 (see `manifest.json` for the authoritative list):
 Each fixture has a sibling `<name>.LICENSE` with the verbatim license
 deed and `<name>.PROVENANCE` recording source, SHA-256, and retrieval
 date. Most fixtures are CC0; the six `IDC-*` series (CC BY 3.0/4.0, attribution to IDC and the collection DOI in their `.LICENSE`), `LuCa-7color_crop.ome.tiff` (CC BY 4.0, attribution to the OME Consortium and PerkinElmer in its `.LICENSE`), `XT375_crop.ome.tif` (CC BY 4.0, attribution to the Zenodo dataset by Jia-Yun Chen and Sandro Santagata in its `.LICENSE`), `retina_large_crop.ome.tiff` (CC BY 4.0, attribution to the OME Consortium and Andor Bitplane in its `.LICENSE`), `3DHISTECH-ZSTACK-crop` and its OME-TIFF conversion `3DHISTECH-ZSTACK-crop.ome.tiff` (CC BY 4.0, attribution to the DICOM WG-26 2025 Connectathon dataset published by NEMA in their `.LICENSE`), `HandEcompressed_crop.qptiff` and `LuCa-7color_crop.qptiff` (CC BY 4.0, attribution to PerkinElmer and the OME sample data in their `.LICENSE`), `scan_621_grundium_dicom`, the four `590_crop_*`
-ImageScope-export crops, and `239551.svs` are original work contributed under
-CC-BY-4.0 and **require attribution** (see their `.LICENSE`).
+ImageScope-export crops, `616_description_imagescope.svs` and `239551.svs` are
+original work contributed under CC-BY-4.0 and **require attribution** (see
+their `.LICENSE`). The other `*_description_*` SVS files are CC0, derived from
+CMU-1 (`scripts/imagescope_descriptions/` says how they were made).
 DICOM fixtures are directories of `.dcm` instances (the sidecars sit next to
 the directory). A MIRAX slide is a `.mrxs` file plus the data folder of the
 same name beside it; the sidecars sit next to the `.mrxs` file.
@@ -57,12 +68,12 @@ same name beside it; the sidecars sit next to the `.mrxs` file.
 ## How CI consumers use this
 
 Each GitHub Release hosts per-format tarballs; releases are cumulative, so the
-latest tag holds the whole corpus. The current release is **`v18`**:
-- `svs.tar` (~63 MB)
+latest tag holds the whole corpus. The current release is **`v19`**:
+- `svs.tar` (~76 MB): new in `v19`, nine small exports with descriptions (`*_description_*`): ImageScope 12.4.7 exports of CMU-1 and a Grundium scan, and two wsitools crops in the same form
 - `ndpi.tar` (~189 MB)
 - `philips-tiff.tar` (~278 MB)
 - `generic-tiff.tar` (~2 MB)
-- `ome-tiff.tar` (~153 MB): CMU-1-Small-Region, LuCa-7color_crop, XT375_crop, retina_large_crop (a Z-stack of 2 channels × 64 focal planes), 3DHISTECH-ZSTACK-crop (new in `v18`: a brightfield Z-stack of 5 RGB focal planes, Bio-Formats' conversion of the DICOM crop)
+- `ome-tiff.tar` (~153 MB): CMU-1-Small-Region, LuCa-7color_crop, XT375_crop, retina_large_crop (a Z-stack of 2 channels × 64 focal planes), 3DHISTECH-ZSTACK-crop (a brightfield Z-stack of 5 RGB focal planes, Bio-Formats' conversion of the DICOM crop)
 - `bif.tar` (~217 MB)
 - `cog-wsi.tar` (~2 MB)
 - `dicom.tar` (~143 MB): 3DHISTECH-JP2K, 3DHISTECH-HTJ2K, Leica-4, 3DHISTECH-ZSTACK-crop (a Z-stack of 5 focal planes plus its extended-depth-of-field image)

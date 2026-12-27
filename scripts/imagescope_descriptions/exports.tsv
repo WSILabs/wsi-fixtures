@@ -1,0 +1,11 @@
+# The description exports for WSILabs/wsireader#172, in the order they were made (see README.md).
+# file	parent (a source scan or an earlier export)	expected description as a Go string, or - to report only	[flags: optional, lf]
+cmu1_description_1_imagescope.svs	CMU-1.svs	"first export"
+cmu1_description_2_imagescope.svs	cmu1_description_1_imagescope.svs	"second export; with a semicolon"
+cmu1_description_3_imagescope.svs	cmu1_description_2_imagescope.svs	"third export"
+cmu1_description_empty_imagescope.svs	CMU-1.svs	""
+cmu1_description_chars_imagescope.svs	CMU-1.svs	-
+cmu1_description_pipe_imagescope.svs	CMU-1.svs	"before the pipe"
+616_description_imagescope.svs	scan_616_.svs	"from a Grundium scan"
+cmu1_description_wsitools.svs	CMU-1.svs	"wsitools export; with a semicolon"	lf
+cmu1_description_1_then_wsitools.svs	cmu1_description_1_imagescope.svs	"wsitools second export"	lf

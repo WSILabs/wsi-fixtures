@@ -1,0 +1,19 @@
+source: CMU-1.svs (openslide-testdata, Aperio; 177552579 bytes, SHA-256 00a3d54482cd707abf254fe69dccc8d06b8ff757a1663f1290c23418c480eb30)
+source_url: https://openslide.cs.cmu.edu/download/openslide-testdata/Aperio/CMU-1.svs
+retrieval_date: 2026-12-27
+derivation_date: 2026-12-27
+format: Aperio SVS written by wsitools 0.48.0 in ImageScope's export form (JPEG quality 85, 256 x 256 tiles; thumbnail, label and macro), classic TIFF, level 0 2000 x 2000
+size_bytes: 1799258
+sha256: 69323a8f6ac58642ea0b7513beb5de8eaa140f6f8d65a02da1f678556b2c1ac9
+license_spdx: CC0-1.0
+license_file: cmu1_description_wsitools.svs.LICENSE
+tools: wsitools 0.48.0: wsitools crop --rect 42673,5576,2000,2000 --description "wsitools export; with a semicolon" CMU-1.svs
+region: left 42673, top 5576, width 2000, height 2000 (in the source's level-0 pixels)
+description_typed: "wsitools export; with a semicolon"
+level0_image_description_to_first_pipe: "Aperio Image Library v0.48.0 \r\n46000x32914 [42673,5576 2000x2000] (256x256) JPEG/RGB Q=85;wsitools export; with a semicolon;Aperio Image Library v10.0.51\n46920x33014 [0,100 46000x32914] (256x256) JPEG/RGB Q=30"
+script: scripts/imagescope_descriptions/ (README.md says how the files were made; check.go checks them)
+citation: |
+  Made for WSILabs/wsireader#172 (reading the descriptions ImageScope writes
+  into SVS files). wsitools writes ImageScope's form with its own version on
+  the software line (Aperio Image Library v0.48.0), and rewrites the copied
+  source's line breaks as a bare \n.

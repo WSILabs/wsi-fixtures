@@ -1,0 +1,23 @@
+source: scan_616_.svs (332585770 bytes, SHA-256 5c0ed85395cdb4d6d416d950dab1472650413c82b526c6b4c2ac6a0a19358b67): a Grundium Ocus scan, by the copyright holder, of a commercial teaching slide labeled "C05 Human Bone marrow, c.s."; the label carries no patient information
+source_url: (original; contributed by the copyright holder)
+retrieval_date: 2026-12-27
+derivation_date: 2026-12-27
+format: Aperio SVS, an Aperio ImageScope 12.4.7 Extract Image Region export (JPEG quality 70, 256 x 256 tiles; thumbnail, label and macro), classic TIFF, level 0 100 x 1000
+size_bytes: 1098231
+sha256: a05a359440016daf09e3fc11478cc4406364d41f0461d8bb396c4cd71ed5d5a8
+license_spdx: CC-BY-4.0
+license_file: 616_description_imagescope.svs.LICENSE
+copyright_holder: Toby C. Cornish / WSILabs
+tools: Aperio ImageScope 12.4.7 (Aperio Image Library v12.4.7), Extract Image Region: SVS, JPEG, Quality 70, Tile Size 256, size 100 %, ICC Profile Embed, Thumbnail, Label and Macro checked
+region: left 30229, top 16384, width 100, height 1000 (in the source's level-0 pixels)
+description_typed: "from a Grundium scan"
+level0_image_description_to_first_pipe: "Aperio Image Library v12.4.7 \r\n49152x40960 [30229,16384 100x1000] (256x256) JPEG/RGB Q=70;from a Grundium scan;Aperio Image, Grundium Ocus\r\n"
+script: scripts/imagescope_descriptions/ (README.md says how the files were made; check.go checks them)
+attribution_required: |
+  "scan_616 bone-marrow whole-slide image crop, (c) Toby C. Cornish / WSILabs,
+   licensed under CC BY 4.0."
+citation: |
+  Made for WSILabs/wsireader#172 (reading the descriptions ImageScope writes
+  into SVS files). An export of a Grundium Ocus scan, whose description has
+  no geometry line and a line break just before its first |: the description
+  is followed by "Aperio Image, Grundium Ocus\r\n", then the properties.
