@@ -9,3 +9,8 @@ cmu1_description_pipe_imagescope.svs	CMU-1.svs	"before the pipe"
 616_description_imagescope.svs	scan_616_.svs	"from a Grundium scan"
 cmu1_description_wsitools.svs	CMU-1.svs	"wsitools export; with a semicolon"	lf
 cmu1_description_1_then_wsitools.svs	cmu1_description_1_imagescope.svs	"wsitools second export"	lf
+cmu1_description_wsitools220.svs	CMU-1.svs	"wsitools export; with a semicolon"	lf
+cmu1_description_1_then_wsitools220.svs	cmu1_description_1_imagescope.svs	"wsitools second export"	lf
+cmu1_crop_wsitools220.svs	CMU-1.svs	""	lf
+cmu1_crop_downsample_wsitools220.svs	cmu1_crop_wsitools220.svs	""	lf
+cmu1_crop_downsample_description_wsitools220.svs	cmu1_crop_wsitools220.svs	"downsampled 2x"	lf

@@ -1,5 +1,5 @@
 {
-  "version": "v19",
+  "version": "v20",
   "fixtures": [
     {
       "path": "fixtures/svs/CMU-1-Small-Region.svs",
@@ -149,6 +149,56 @@
       "retrieval_date": "2026-12-27",
       "license_spdx": "CC0-1.0",
       "license_file": "fixtures/svs/cmu1_description_1_then_wsitools.svs.LICENSE",
+      "tarball_asset": "svs.tar"
+    },
+    {
+      "path": "fixtures/svs/cmu1_crop_wsitools220.svs",
+      "size": 1799122,
+      "sha256": "4bd268da3886cf5ed36afb2393f93b6380c61d82169041ca015f2802f041f42a",
+      "source_url": "https://openslide.cs.cmu.edu/download/openslide-testdata/Aperio/CMU-1.svs",
+      "retrieval_date": "2026-12-27",
+      "license_spdx": "CC0-1.0",
+      "license_file": "fixtures/svs/cmu1_crop_wsitools220.svs.LICENSE",
+      "tarball_asset": "svs.tar"
+    },
+    {
+      "path": "fixtures/svs/cmu1_description_wsitools220.svs",
+      "size": 1799260,
+      "sha256": "d27257ccf99b77fd9d51753986d110c194c4c8c20bbab2b973785ffecac83afc",
+      "source_url": "https://openslide.cs.cmu.edu/download/openslide-testdata/Aperio/CMU-1.svs",
+      "retrieval_date": "2026-12-27",
+      "license_spdx": "CC0-1.0",
+      "license_file": "fixtures/svs/cmu1_description_wsitools220.svs.LICENSE",
+      "tarball_asset": "svs.tar"
+    },
+    {
+      "path": "fixtures/svs/cmu1_description_1_then_wsitools220.svs",
+      "size": 1557182,
+      "sha256": "3297c85d3de1b9b99efcb94eabcccd8027193c412df72da89174a62b756ab003",
+      "source_url": "https://openslide.cs.cmu.edu/download/openslide-testdata/Aperio/CMU-1.svs (via fixtures/svs/cmu1_description_1_imagescope.svs)",
+      "retrieval_date": "2026-12-27",
+      "license_spdx": "CC0-1.0",
+      "license_file": "fixtures/svs/cmu1_description_1_then_wsitools220.svs.LICENSE",
+      "tarball_asset": "svs.tar"
+    },
+    {
+      "path": "fixtures/svs/cmu1_crop_downsample_wsitools220.svs",
+      "size": 1186782,
+      "sha256": "e16fe541a47488877f0d8bb748d7367c58ca1626d4e79b74dc8a7c9c52965ff2",
+      "source_url": "https://openslide.cs.cmu.edu/download/openslide-testdata/Aperio/CMU-1.svs (via fixtures/svs/cmu1_crop_wsitools220.svs)",
+      "retrieval_date": "2026-12-27",
+      "license_spdx": "CC0-1.0",
+      "license_file": "fixtures/svs/cmu1_crop_downsample_wsitools220.svs.LICENSE",
+      "tarball_asset": "svs.tar"
+    },
+    {
+      "path": "fixtures/svs/cmu1_crop_downsample_description_wsitools220.svs",
+      "size": 1186882,
+      "sha256": "e6ebf52f1f2e28d81e7b7a97ba510dcefd17144fe6b56d912161732db475d506",
+      "source_url": "https://openslide.cs.cmu.edu/download/openslide-testdata/Aperio/CMU-1.svs (via fixtures/svs/cmu1_crop_wsitools220.svs)",
+      "retrieval_date": "2026-12-27",
+      "license_spdx": "CC0-1.0",
+      "license_file": "fixtures/svs/cmu1_crop_downsample_description_wsitools220.svs.LICENSE",
       "tarball_asset": "svs.tar"
     },
     {
