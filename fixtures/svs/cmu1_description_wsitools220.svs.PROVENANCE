@@ -1,0 +1,19 @@
+source: CMU-1.svs (openslide-testdata, Aperio; 177552579 bytes, SHA-256 00a3d54482cd707abf254fe69dccc8d06b8ff757a1663f1290c23418c480eb30)
+source_url: https://openslide.cs.cmu.edu/download/openslide-testdata/Aperio/CMU-1.svs
+retrieval_date: 2026-12-27
+derivation_date: 2026-12-28
+format: Aperio SVS written by wsitools 0.49.0 in ImageScope's export form (JPEG quality 85, 256 x 256 tiles; thumbnail, label and macro), classic TIFF, level 0 2000 x 2000
+size_bytes: 1799260
+sha256: d27257ccf99b77fd9d51753986d110c194c4c8c20bbab2b973785ffecac83afc
+license_spdx: CC0-1.0
+license_file: cmu1_description_wsitools220.svs.LICENSE
+tools: wsitools 0.49.0 (the released windows-amd64 binary, its SHA256SUMS checked): wsitools crop --rect 42673,5576,2000,2000 --description "wsitools export; with a semicolon" -o cmu1_description_wsitools220.svs CMU-1.svs
+region: left 42673, top 5576, width 2000, height 2000 (in the source's level-0 pixels)
+description_typed: "wsitools export; with a semicolon"
+level0_image_description_to_first_pipe: "Aperio Image, wsitools/0.49.0 \r\n46000x32914 [42673,5576 2000x2000] (256x256) JPEG/RGB Q=85;wsitools export; with a semicolon;Aperio Image Library v10.0.51\n46920x33014 [0,100 46000x32914] (256x256) JPEG/RGB Q=30"
+script: scripts/imagescope_descriptions/ (README.md says how the files were made; check.go checks them)
+citation: |
+  Made for WSILabs/wsireader#177 and WSILabs/wsitools#220.
+  A wsitools 0.49.0 crop in the form WSILabs/wsitools#220 writes: the software
+  line is "Aperio Image, wsitools/<version>", not cmu1_description_wsitools.svs's
+  "Aperio Image Library v0.48.0". The same region and description as that file.

@@ -1,7 +1,7 @@
 # SVS description fixtures (WSILabs/wsireader#172)
 
-Small Aperio ImageScope exports whose Description box was filled in, and two
-wsitools crops that write the same form, in `fixtures/svs/`. Aperio
+Small Aperio ImageScope exports whose Description box was filled in, and
+wsitools crops and downsamples that write the same form, in `fixtures/svs/`. Aperio
 ImageScope's Extract Image Region writes the description as a `;` segment in
 level 0's ImageDescription, after the crop geometry. Each export puts the
 source's description, up to its first `|`, after its own description, so a
@@ -54,8 +54,13 @@ The other common form, an older Aperio library writing a bare `\n`
 | `616_description_imagescope.svs` | `scan_616_.svs` | 100 × 1000 | `from a Grundium scan` |
 | `cmu1_description_wsitools.svs` | `CMU-1.svs` | 2000 × 2000 | `wsitools export; with a semicolon` (wsitools) |
 | `cmu1_description_1_then_wsitools.svs` | file 1 | 1610 × 1490 | `wsitools second export` (wsitools) |
+| `cmu1_description_wsitools220.svs` | `CMU-1.svs` | 2000 × 2000 | `wsitools export; with a semicolon` (wsitools 0.49.0) |
+| `cmu1_description_1_then_wsitools220.svs` | file 1 | 1610 × 1490 | `wsitools second export` (wsitools 0.49.0) |
+| `cmu1_crop_wsitools220.svs` | `CMU-1.svs` | 2000 × 2000 | (none: no `--description`; wsitools 0.49.0) |
+| `cmu1_crop_downsample_wsitools220.svs` | the crop above | 1000 × 1000 | (none; a 2× downsample, wsitools 0.49.0) |
+| `cmu1_crop_downsample_description_wsitools220.svs` | the crop above | 1000 × 1000 | `downsampled 2x` (a 2× downsample, wsitools 0.49.0) |
 
-The two wsitools files were made by wsitools 0.48.0 on 2026-12-27:
+The two `*_wsitools.svs` files were made by wsitools 0.48.0 on 2026-12-27:
 
 ```sh
 wsitools crop --rect 42673,5576,2000,2000 --description "wsitools export; with a semicolon" CMU-1.svs ...
@@ -65,6 +70,23 @@ wsitools crop --rect 300,300,1610,1490 --description "wsitools second export" cm
 They use the same regions as files 1 and 2, write their own version on the
 software line (`Aperio Image Library v0.48.0`), JPEG quality 85, and rewrite
 the copied source's line breaks as a bare `\n`.
+
+The five `*_wsitools220.svs` files were made by the released wsitools 0.49.0
+(its windows-amd64 binary, checked against the release's SHA256SUMS) on
+2026-12-28. They are in the form WSILabs/wsitools#220 writes: the software line
+is `Aperio Image, wsitools/0.49.0`, and a downsample records its geometry with
+`-> 1000x1000` and chains the crop it was made from:
+
+```sh
+wsitools crop --rect 42673,5576,2000,2000 -o cmu1_crop_wsitools220.svs CMU-1.svs
+wsitools crop --rect 42673,5576,2000,2000 --description "wsitools export; with a semicolon" -o cmu1_description_wsitools220.svs CMU-1.svs
+wsitools crop --rect 300,300,1610,1490 --description "wsitools second export" -o cmu1_description_1_then_wsitools220.svs cmu1_description_1_imagescope.svs
+wsitools downsample -o cmu1_crop_downsample_wsitools220.svs cmu1_crop_wsitools220.svs
+wsitools downsample --description "downsampled 2x" -o cmu1_crop_downsample_description_wsitools220.svs cmu1_crop_wsitools220.svs
+```
+
+Their tiles are byte-identical to the same commands run with a wsitools build
+of the day before, which differed only in its version string.
 
 ## Licenses
 
@@ -166,7 +188,7 @@ ImageScope's defaults.
 
 ## Size
 
-The nine files total 13.5 MB. Most of an ImageScope export isn't the region:
+The fourteen files total 21.0 MB. Most of an ImageScope export isn't the region:
 
 - **CMU-1 exports, 0.8–2.2 MB each:** the label (0.37 MB), the overview
   (0.09 MB), and the thumbnail (up to 0.3 MB), which ImageScope 12.4.7
