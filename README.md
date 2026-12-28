@@ -68,8 +68,8 @@ same name beside it; the sidecars sit next to the `.mrxs` file.
 ## How CI consumers use this
 
 Each GitHub Release hosts per-format tarballs; releases are cumulative, so the
-latest tag holds the whole corpus. The current release is **`v19`**:
-- `svs.tar` (~76 MB): new in `v19`, nine small exports with descriptions (`*_description_*`): ImageScope 12.4.7 exports of CMU-1 and a Grundium scan, and two wsitools crops in the same form
+latest tag holds the whole corpus. The current release is **`v20`**:
+- `svs.tar` (~83 MB): new in `v20`, five wsitools 0.49.0 crops and downsamples in WSILabs/wsitools#220's form (`*_wsitools220.svs`); from `v19`, nine small exports with descriptions (`*_description_*`): ImageScope 12.4.7 exports of CMU-1 and a Grundium scan, and two wsitools 0.48.0 crops in the same form
 - `ndpi.tar` (~189 MB)
 - `philips-tiff.tar` (~278 MB)
 - `generic-tiff.tar` (~2 MB)
